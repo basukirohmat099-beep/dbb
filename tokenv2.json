@@ -9,10 +9,13 @@
     8949555424
   ],
   "tokens": [
-    "9094764847:AAGiwtEkQWu8mmu1aiulxqREqbnGLd3yMU8"
+    "9094764847:AAGiwtEkQWu8mmu1aiulxqREqbnGLd3yMU8",
+    "8841563277"
   ],
   "pendingSetoran": {},
   "fullupUsers": [],
   "pendingRoleGrants": [],
-  "addTokenUsage": {}
+  "addTokenUsage": {
+    "8841563277": 1
+  }
 }
