@@ -9,8 +9,12 @@
   "fullupUsers": [
     1172551384
   ],
-  "tokens": [],
+  "tokens": [
+    "92929292jwkwmwnwnw"
+  ],
   "pendingSetoran": {},
   "pendingRoleGrants": [],
-  "addTokenUsage": {}
+  "addTokenUsage": {
+    "8888399238": 1
+  }
 }
