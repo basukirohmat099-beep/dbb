@@ -4,7 +4,9 @@
   "resellers": [],
   "admins": [],
   "mods": [],
-  "fullupUsers": [],
+  "fullupUsers": [
+    1172551384
+  ],
   "tokens": [],
   "pendingSetoran": {},
   "pendingRoleGrants": [
