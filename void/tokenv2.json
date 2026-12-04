@@ -9,17 +9,6 @@
   ],
   "tokens": [],
   "pendingSetoran": {},
-  "pendingRoleGrants": [
-    {
-      "buyerUsername": "@xyzyanzy",
-      "buyerUsernameClean": "xyzyanzy",
-      "role": "fullup",
-      "roleName": "Full Up",
-      "payerUserId": 7565486613,
-      "payerName": "#xyanzz! 𝐎𝐟𝐟𝐢𝐜𝐢𝐚𝐥",
-      "approvedBy": "#xyanzz! 𝐎𝐟𝐟𝐢𝐜𝐢𝐚𝐥",
-      "approvedAt": 1796424465956
-    }
-  ],
+  "pendingRoleGrants": [],
   "addTokenUsage": {}
 }
