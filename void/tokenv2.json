@@ -11,17 +11,6 @@
   ],
   "tokens": [],
   "pendingSetoran": {},
-  "pendingRoleGrants": [
-    {
-      "buyerUsername": "@xyzyanzzii",
-      "buyerUsernameClean": "xyzyanzzii",
-      "role": "partner",
-      "roleName": "Partner",
-      "payerUserId": 7565486613,
-      "payerName": "#xyanzz! 𝐎𝐟𝐟𝐢𝐜𝐢𝐚𝐥",
-      "approvedBy": "#xyanzz! 𝐎𝐟𝐟𝐢𝐜𝐢𝐚𝐥",
-      "approvedAt": 1796425498553
-    }
-  ],
+  "pendingRoleGrants": [],
   "addTokenUsage": {}
 }
