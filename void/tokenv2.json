@@ -6,19 +6,18 @@
   "mods": [],
   "fullupUsers": [],
   "tokens": [],
-  "pendingSetoran": {
-    "7565486613": {
-      "role": "fullup",
-      "roleName": "Full Up",
-      "name": "#xyanzz! 𝐎𝐟𝐟𝐢𝐜𝐢𝐚𝐥",
-      "username": "@xyzyanzzi",
-      "status": "WAITING_ACC",
-      "createdAt": 1796424419164,
+  "pendingSetoran": {},
+  "pendingRoleGrants": [
+    {
       "buyerUsername": "@xyzyanzy",
       "buyerUsernameClean": "xyzyanzy",
-      "buktiTransferFileId": "AgACAgUAAxkBAANgaxNDAeqF4ty_njKgzmgh7gfgeHAAAlYYaxsjeJlU-hv2kxtMzPMBAAMCAAN5AAM9BA"
+      "role": "fullup",
+      "roleName": "Full Up",
+      "payerUserId": 7565486613,
+      "payerName": "#xyanzz! 𝐎𝐟𝐟𝐢𝐜𝐢𝐚𝐥",
+      "approvedBy": "#xyanzz! 𝐎𝐟𝐟𝐢𝐜𝐢𝐚𝐥",
+      "approvedAt": 1796424465956
     }
-  },
-  "pendingRoleGrants": [],
+  ],
   "addTokenUsage": {}
 }
