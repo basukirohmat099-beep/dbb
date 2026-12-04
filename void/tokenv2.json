@@ -2,11 +2,20 @@
   "owners": [],
   "pts": [],
   "resellers": [],
+  "admins": [],
   "mods": [],
   "fullupUsers": [],
   "tokens": [],
-  "pendingSetoran": {},
+  "pendingSetoran": {
+    "7565486613": {
+      "role": "fullup",
+      "roleName": "Full Up",
+      "name": "#xyanzz! 𝐎𝐟𝐟𝐢𝐜𝐢𝐚𝐥",
+      "username": "@xyzyanzzi",
+      "status": "WAITING_BUYER_USERNAME",
+      "createdAt": 1796424419164
+    }
+  },
   "pendingRoleGrants": [],
-  "addTokenUsage": {},
-  "admins": []
+  "addTokenUsage": {}
 }
