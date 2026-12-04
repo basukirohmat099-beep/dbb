@@ -1,0 +1,13 @@
+{
+  "users": {},
+  "availableRoles": [
+    "member",
+    "reseller",
+    "partner",
+    "admin",
+    "owner",
+    "moderator",
+    "staff",
+    "developer"
+  ]
+}
