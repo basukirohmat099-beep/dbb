@@ -16,5 +16,14 @@
     "pairId": "621209B884199E45",
     "createdAt": "2026-12-04T20:36:17.133Z",
     "createdBy": "7565486613"
+  },
+  {
+    "username": "budi123",
+    "password": "Rahasia123",
+    "role": "member",
+    "expiredDate": "2027-01-03T22:55:57.358Z",
+    "pairId": "B90DE8DF637D65CA",
+    "createdAt": "2026-12-04T22:55:57.358Z",
+    "createdBy": "7565486613"
   }
 ]
