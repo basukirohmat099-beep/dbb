@@ -8,19 +8,18 @@
     1172551384
   ],
   "tokens": [],
-  "pendingSetoran": {
-    "7565486613": {
-      "role": "partner",
-      "roleName": "Partner",
-      "name": "#xyanzz! 𝐎𝐟𝐟𝐢𝐜𝐢𝐚𝐥",
-      "username": "@xyzyanzzi",
-      "status": "WAITING_ACC",
-      "createdAt": 1796425476503,
+  "pendingSetoran": {},
+  "pendingRoleGrants": [
+    {
       "buyerUsername": "@xyzyanzzii",
       "buyerUsernameClean": "xyzyanzzii",
-      "buktiTransferFileId": "AgACAgUAAxkBAAONaxNHExE8Y2D9rHFtxu8m_1_Hfn0AAoERaxv6UKBUyI4Vf96bJdkBAAMCAAN5AAM9BA"
+      "role": "partner",
+      "roleName": "Partner",
+      "payerUserId": 7565486613,
+      "payerName": "#xyanzz! 𝐎𝐟𝐟𝐢𝐜𝐢𝐚𝐥",
+      "approvedBy": "#xyanzz! 𝐎𝐟𝐟𝐢𝐜𝐢𝐚𝐥",
+      "approvedAt": 1796425498553
     }
-  },
-  "pendingRoleGrants": [],
+  ],
   "addTokenUsage": {}
 }
