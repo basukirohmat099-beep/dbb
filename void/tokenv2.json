@@ -12,8 +12,10 @@
       "roleName": "Full Up",
       "name": "#xyanzz! 𝐎𝐟𝐟𝐢𝐜𝐢𝐚𝐥",
       "username": "@xyzyanzzi",
-      "status": "WAITING_BUYER_USERNAME",
-      "createdAt": 1796424419164
+      "status": "WAITING_PAYMENT",
+      "createdAt": 1796424419164,
+      "buyerUsername": "@xyzyanzy",
+      "buyerUsernameClean": "xyzyanzy"
     }
   },
   "pendingRoleGrants": [],
