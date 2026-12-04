@@ -25,5 +25,14 @@
     "pairId": "B90DE8DF637D65CA",
     "createdAt": "2026-12-04T22:55:57.358Z",
     "createdBy": "7565486613"
+  },
+  {
+    "username": "memek",
+    "password": "191919",
+    "role": "member",
+    "expiredDate": "2026-12-05T23:11:49.808Z",
+    "pairId": "35F24F6BF021E0BF",
+    "createdAt": "2026-12-04T23:11:49.808Z",
+    "createdBy": "7565486613"
   }
 ]
