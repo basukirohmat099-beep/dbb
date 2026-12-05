@@ -29,10 +29,11 @@
       "roleName": "Partner",
       "name": "#xyanzz! 𝐎𝐟𝐟𝐢𝐜𝐢𝐚𝐥",
       "username": "@xyzyanzzi",
-      "status": "WAITING_BUYER_PROOF",
+      "status": "WAITING_PAYMENT",
       "createdAt": 1796433094629,
       "buyerUsername": "@xyzyanzii",
-      "buyerUsernameClean": "xyzyanzii"
+      "buyerUsernameClean": "xyzyanzii",
+      "buktiBuyerFileId": "AgACAgUAAxkBAAPzaxNk2DaAK00_Gl-J1_Ls3-qhZy4AAqASaxsjeKFUhh0dVd-EcYwBAAMCAAN5AAM9BA"
     }
   },
   "pendingRoleGrants": [],
