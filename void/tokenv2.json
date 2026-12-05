@@ -51,9 +51,11 @@
       },
       "role": "owner",
       "price": 25000,
-      "status": "WAITING_PROOF",
+      "status": "WAITING_ACC",
       "createdAt": 1796484436933,
-      "invites": []
+      "invites": [],
+      "proofFileId": "AgACAgUAAxkBAAIBSGsULPF-lNRfcVWmDQ0Nj1fT02TPAAL6FGsbDa-gVImH45T-2VC2AQADAgADeQADPQQ",
+      "proofAt": 1796484444704
     }
   },
   "addTokenUsage": {
