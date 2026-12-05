@@ -37,7 +37,11 @@
     }
   },
   "ckeyBuyerUsage": {},
-  "ckeyExtraQuota": {},
+  "ckeyExtraQuota": {
+    "929292": {
+      "buyer:member": 1
+    }
+  },
   "telegramUsers": {
     "xyzyanzzi": 7565486613,
     "official_coindesk_support694": 5932154931,
