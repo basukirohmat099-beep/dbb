@@ -44,13 +44,7 @@
       "joinApproved": false
     }
   ],
-  "addTokenUsage": {
-    "8888399238": 0,
-    "8306752132": 0,
-    "8868595549": 0,
-    "8376982001": 1,
-    "8283587042": 1
-  },
+  "addTokenUsage": {},
   "ckeySelfUsage": {
     "5932154931": {
       "partner": 1
