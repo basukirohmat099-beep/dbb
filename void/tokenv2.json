@@ -27,7 +27,8 @@
     "9253732564",
     "8478737895:AAGwBNmsP25hCQfd6mc78CWQGNqCP9s3fDU",
     "9048305360:AAGCCs7BorZPe-CkDFL8fmxDc5kaueXvhE0",
-    "8478737895"
+    "8478737895",
+    "9295080588:AAHxUF9xBKXZ2EA1No7-9XDAfhGmLZ0PLGA"
   ],
   "pendingSetoran": {},
   "pendingRoleGrants": [
@@ -47,6 +48,7 @@
     }
   ],
   "addTokenUsage": {
+    "1771954755": 1,
     "8376982001": 1
   },
   "ckeySelfUsage": {
