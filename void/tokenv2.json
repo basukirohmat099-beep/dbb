@@ -32,24 +32,7 @@
     "9295080588:AAHxUF9xBKXZ2EA1No7-9XDAfhGmLZ0PLGA"
   ],
   "pendingSetoran": {},
-  "pendingRoleGrants": [
-    {
-      "buyerUsername": "@xyzyanzii",
-      "buyerUsernameClean": "xyzyanzii",
-      "role": "partner",
-      "roleName": "Partner",
-      "payerUserId": 7565486613,
-      "payerName": "#xyanzz! 𝐎𝐟𝐟𝐢𝐜𝐢𝐚𝐥",
-      "approvedBy": "#xyanzz! 𝐎𝐟𝐟𝐢𝐜𝐢𝐚𝐥",
-      "approvedAt": 1796433132101,
-      "inviteLink": "https://t.me/+c6J90XW1hPgwYzY1",
-      "inviteGroupId": "-1004264056989",
-      "inviteExpiresAt": 1796519532462,
-      "joinApproved": true,
-      "joinedAt": 1796478305410,
-      "joinedUserId": 1705781337
-    }
-  ],
+  "pendingRoleGrants": [],
   "addTokenUsage": {
     "1771954755": 1,
     "8376982001": 1
