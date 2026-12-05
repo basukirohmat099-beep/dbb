@@ -44,7 +44,9 @@
       "inviteLink": "https://t.me/+c6J90XW1hPgwYzY1",
       "inviteGroupId": "-1004264056989",
       "inviteExpiresAt": 1796519532462,
-      "joinApproved": false
+      "joinApproved": true,
+      "joinedAt": 1796478305410,
+      "joinedUserId": 1705781337
     }
   ],
   "addTokenUsage": {
