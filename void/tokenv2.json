@@ -40,22 +40,7 @@
   ],
   "pendingSetoran": {},
   "pendingRoleGrants": [],
-  "pendingAccessPurchases": {
-    "2E123FFCD14C": {
-      "id": "2E123FFCD14C",
-      "buyerId": 8568794754,
-      "buyerInfo": {
-        "first_name": "Official Coinbase Support Service",
-        "last_name": "",
-        "username": "Official_CoinDesk_Support604"
-      },
-      "role": "staff",
-      "price": 45000,
-      "status": "WAITING_PROOF",
-      "createdAt": 1796484426606,
-      "invites": []
-    }
-  },
+  "pendingAccessPurchases": {},
   "addTokenUsage": {
     "1771954755": 1,
     "8376982001": 1,
