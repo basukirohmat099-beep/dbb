@@ -19,21 +19,23 @@
     "92929292jwkwmwnwnw",
     "ambatukammmmmm"
   ],
-  "pendingSetoran": {
-    "7565486613": {
-      "role": "partner",
-      "roleName": "Partner",
-      "name": "#xyanzz! 𝐎𝐟𝐟𝐢𝐜𝐢𝐚𝐥",
-      "username": "@xyzyanzzi",
-      "status": "WAITING_ACC",
-      "createdAt": 1796429561256,
+  "pendingSetoran": {},
+  "pendingRoleGrants": [
+    {
       "buyerUsername": "@Official_CoinDesk_Support694",
       "buyerUsernameClean": "official_coindesk_support694",
-      "buktiBuyerFileId": "AgACAgUAAxkBAAONaxNHExE8Y2D9rHFtxu8m_1_Hfn0AAoERaxv6UKBUyI4Vf96bJdkBAAMCAAN5AAM9BA",
-      "buktiTransferFileId": "AgACAgUAAxkBAAOqaxNXCzEGmALevEVuMHaLLXZUsmEAApsSaxsjeKFUipRUpu8VEuQBAAMCAAN4AAM9BA"
+      "role": "partner",
+      "roleName": "Partner",
+      "payerUserId": 7565486613,
+      "payerName": "#xyanzz! 𝐎𝐟𝐟𝐢𝐜𝐢𝐚𝐥",
+      "approvedBy": "#xyanzz! 𝐎𝐟𝐟𝐢𝐜𝐢𝐚𝐥",
+      "approvedAt": 1796429589933,
+      "inviteLink": "https://t.me/+nASoci4aUkw2YzU1",
+      "inviteGroupId": "-1004264056989",
+      "inviteExpiresAt": 1796515990275,
+      "joinApproved": false
     }
-  },
-  "pendingRoleGrants": [],
+  ],
   "addTokenUsage": {
     "8888399238": 1,
     "8306752132": 1
