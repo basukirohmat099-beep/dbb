@@ -23,7 +23,16 @@
     "9253732564",
     "8478737895:AAGwBNmsP25hCQfd6mc78CWQGNqCP9s3fDU"
   ],
-  "pendingSetoran": {},
+  "pendingSetoran": {
+    "7565486613": {
+      "role": "fullup",
+      "roleName": "Member",
+      "name": "#xyanzz! 𝐎𝐟𝐟𝐢𝐜𝐢𝐚𝐥",
+      "username": "@xyzyanzzi",
+      "status": "WAITING_BUYER_USERNAME",
+      "createdAt": 1796433046547
+    }
+  },
   "pendingRoleGrants": [],
   "addTokenUsage": {
     "8888399238": 0,
