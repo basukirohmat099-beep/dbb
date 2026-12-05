@@ -26,7 +26,8 @@
   "tokens": [
     "9253732564",
     "8478737895:AAGwBNmsP25hCQfd6mc78CWQGNqCP9s3fDU",
-    "9048305360:AAGCCs7BorZPe-CkDFL8fmxDc5kaueXvhE0"
+    "9048305360:AAGCCs7BorZPe-CkDFL8fmxDc5kaueXvhE0",
+    "8478737895"
   ],
   "pendingSetoran": {},
   "pendingRoleGrants": [
@@ -45,7 +46,9 @@
       "joinApproved": false
     }
   ],
-  "addTokenUsage": {},
+  "addTokenUsage": {
+    "8376982001": 1
+  },
   "ckeySelfUsage": {
     "5932154931": {
       "partner": 1
