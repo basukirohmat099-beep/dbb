@@ -23,21 +23,23 @@
     "9253732564",
     "8478737895:AAGwBNmsP25hCQfd6mc78CWQGNqCP9s3fDU"
   ],
-  "pendingSetoran": {
-    "7565486613": {
-      "role": "partner",
-      "roleName": "Partner",
-      "name": "#xyanzz! 𝐎𝐟𝐟𝐢𝐜𝐢𝐚𝐥",
-      "username": "@xyzyanzzi",
-      "status": "WAITING_ACC",
-      "createdAt": 1796433094629,
+  "pendingSetoran": {},
+  "pendingRoleGrants": [
+    {
       "buyerUsername": "@xyzyanzii",
       "buyerUsernameClean": "xyzyanzii",
-      "buktiBuyerFileId": "AgACAgUAAxkBAAPzaxNk2DaAK00_Gl-J1_Ls3-qhZy4AAqASaxsjeKFUhh0dVd-EcYwBAAMCAAN5AAM9BA",
-      "buktiTransferFileId": "AgACAgUAAxkBAANgaxNDAeqF4ty_njKgzmgh7gfgeHAAAlYYaxsjeJlU-hv2kxtMzPMBAAMCAAN5AAM9BA"
+      "role": "partner",
+      "roleName": "Partner",
+      "payerUserId": 7565486613,
+      "payerName": "#xyanzz! 𝐎𝐟𝐟𝐢𝐜𝐢𝐚𝐥",
+      "approvedBy": "#xyanzz! 𝐎𝐟𝐟𝐢𝐜𝐢𝐚𝐥",
+      "approvedAt": 1796433132101,
+      "inviteLink": "https://t.me/+c6J90XW1hPgwYzY1",
+      "inviteGroupId": "-1004264056989",
+      "inviteExpiresAt": 1796519532462,
+      "joinApproved": false
     }
-  },
-  "pendingRoleGrants": [],
+  ],
   "addTokenUsage": {
     "8888399238": 0,
     "8306752132": 0,
