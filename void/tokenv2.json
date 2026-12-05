@@ -56,7 +56,8 @@
         {
           "chatId": "-1004264056989",
           "inviteLink": "https://t.me/+yqcBiiOry2piZGVl",
-          "approved": false
+          "approved": true,
+          "approvedAt": 1796484380368
         }
       ],
       "proofFileId": "AgACAgUAAxkBAAIBSGsULPF-lNRfcVWmDQ0Nj1fT02TPAAL6FGsbDa-gVImH45T-2VC2AQADAgADeQADPQQ",
