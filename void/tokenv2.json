@@ -9,6 +9,7 @@
     8306752132,
     1404380948
   ],
+  "staff": [],
   "fullupUsers": [
     1172551384,
     9152436841,
@@ -23,5 +24,9 @@
   "addTokenUsage": {
     "8888399238": 1,
     "8306752132": 1
-  }
+  },
+  "ckeySelfUsage": {},
+  "ckeyBuyerUsage": {},
+  "ckeyExtraQuota": {},
+  "telegramUsers": {}
 }
