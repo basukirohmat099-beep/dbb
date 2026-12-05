@@ -21,24 +21,7 @@
     "ambatukammmmmm"
   ],
   "pendingSetoran": {},
-  "pendingRoleGrants": [
-    {
-      "buyerUsername": "@Official_CoinDesk_Support694",
-      "buyerUsernameClean": "official_coindesk_support694",
-      "role": "partner",
-      "roleName": "Partner",
-      "payerUserId": 7565486613,
-      "payerName": "#xyanzz! 𝐎𝐟𝐟𝐢𝐜𝐢𝐚𝐥",
-      "approvedBy": "#xyanzz! 𝐎𝐟𝐟𝐢𝐜𝐢𝐚𝐥",
-      "approvedAt": 1796429589933,
-      "inviteLink": "https://t.me/+nASoci4aUkw2YzU1",
-      "inviteGroupId": "-1004264056989",
-      "inviteExpiresAt": 1796515990275,
-      "joinApproved": true,
-      "joinedAt": 1796429613372,
-      "joinedUserId": 5932154931
-    }
-  ],
+  "pendingRoleGrants": [],
   "addTokenUsage": {
     "8888399238": 1,
     "8306752132": 1
