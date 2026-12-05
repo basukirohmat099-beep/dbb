@@ -50,11 +50,20 @@
       },
       "role": "partner",
       "price": 15000,
-      "status": "WAITING_ACC",
+      "status": "WAITING_GROUPS",
       "createdAt": 1796484326179,
-      "invites": [],
+      "invites": [
+        {
+          "chatId": "-1004264056989",
+          "inviteLink": "https://t.me/+yqcBiiOry2piZGVl",
+          "approved": false
+        }
+      ],
       "proofFileId": "AgACAgUAAxkBAAIBSGsULPF-lNRfcVWmDQ0Nj1fT02TPAAL6FGsbDa-gVImH45T-2VC2AQADAgADeQADPQQ",
-      "proofAt": 1796484338517
+      "proofAt": 1796484338517,
+      "inviteCreatedAt": 1796484351399,
+      "approvedAt": 1796484351399,
+      "approvedBy": 9101056510
     }
   },
   "addTokenUsage": {
