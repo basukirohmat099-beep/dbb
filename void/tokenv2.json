@@ -20,14 +20,16 @@
     8868595549
   ],
   "tokens": [
-    "9253732564"
+    "9253732564",
+    "8478737895:AAGwBNmsP25hCQfd6mc78CWQGNqCP9s3fDU"
   ],
   "pendingSetoran": {},
   "pendingRoleGrants": [],
   "addTokenUsage": {
     "8888399238": 0,
     "8306752132": 0,
-    "8868595549": 0
+    "8868595549": 0,
+    "8376982001": 1
   },
   "ckeySelfUsage": {
     "5932154931": {
