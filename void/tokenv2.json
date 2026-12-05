@@ -28,7 +28,11 @@
     "8888399238": 1,
     "8306752132": 1
   },
-  "ckeySelfUsage": {},
+  "ckeySelfUsage": {
+    "5932154931": {
+      "partner": 1
+    }
+  },
   "ckeyBuyerUsage": {},
   "ckeyExtraQuota": {},
   "telegramUsers": {
