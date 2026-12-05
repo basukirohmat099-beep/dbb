@@ -9,12 +9,15 @@
   ],
   "pts": [],
   "resellers": [],
+  "admins": [],
   "mods": [
     8949555424,
     9101056510,
     1404380948,
     8758526699
   ],
+  "staff": [],
+  "fullupUsers": [],
   "tokens": [
     "9094764847:AAGiwtEkQWu8mmu1aiulxqREqbnGLd3yMU8",
     "8841563277",
@@ -23,12 +26,18 @@
     "9150471935:AAEMEYC6iY2HHQBnOFQqzq4BcHpJVbDTEdQ"
   ],
   "pendingSetoran": {},
-  "fullupUsers": [],
   "pendingRoleGrants": [],
+  "pendingAccessPurchases": {},
   "addTokenUsage": {
     "8841563277": 1,
     "8758526699": 1,
     "6528213510": 1,
     "9101056510": 1
+  },
+  "ckeySelfUsage": {},
+  "ckeyBuyerUsage": {},
+  "ckeyExtraQuota": {},
+  "telegramUsers": {
+    "xyzyanzzi": 7565486613
   }
 }
