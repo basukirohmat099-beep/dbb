@@ -25,11 +25,12 @@
       "roleName": "Partner",
       "name": "#xyanzz! 𝐎𝐟𝐟𝐢𝐜𝐢𝐚𝐥",
       "username": "@xyzyanzzi",
-      "status": "WAITING_PAYMENT",
+      "status": "WAITING_ACC",
       "createdAt": 1796429467067,
       "buyerUsername": "@Official_CoinDesk_Support694",
       "buyerUsernameClean": "official_coindesk_support694",
-      "buktiBuyerFileId": "AgACAgUAAxkBAAONaxNHExE8Y2D9rHFtxu8m_1_Hfn0AAoERaxv6UKBUyI4Vf96bJdkBAAMCAAN5AAM9BA"
+      "buktiBuyerFileId": "AgACAgUAAxkBAAONaxNHExE8Y2D9rHFtxu8m_1_Hfn0AAoERaxv6UKBUyI4Vf96bJdkBAAMCAAN5AAM9BA",
+      "buktiTransferFileId": "AgACAgUAAxkBAAOhaxNW0qqn1550g2u7CTNKV0JeeE4AApoSaxsjeKFU514qpS2z7lkBAAMCAAN4AAM9BA"
     }
   },
   "pendingRoleGrants": [],
