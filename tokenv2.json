@@ -32,7 +32,22 @@
   ],
   "pendingSetoran": {},
   "pendingRoleGrants": [],
-  "pendingAccessPurchases": {},
+  "pendingAccessPurchases": {
+    "27F500437AC9": {
+      "id": "27F500437AC9",
+      "buyerId": 7565486613,
+      "buyerInfo": {
+        "first_name": "#xyanzz! 𝐎𝐟𝐟𝐢𝐜𝐢𝐚𝐥",
+        "last_name": "",
+        "username": "xyzyanzzi"
+      },
+      "role": "member",
+      "price": 3000,
+      "status": "WAITING_PROOF",
+      "createdAt": 1796558805532,
+      "invites": []
+    }
+  },
   "addTokenUsage": {
     "8841563277": 1,
     "8758526699": 1,
