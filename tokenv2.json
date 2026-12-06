@@ -48,20 +48,6 @@
       "status": "WAITING_PROOF",
       "createdAt": 1796561915191,
       "invites": []
-    },
-    "3FE5BB8E703F": {
-      "id": "3FE5BB8E703F",
-      "buyerId": 7855830949,
-      "buyerInfo": {
-        "first_name": "YoiZ",
-        "last_name": "",
-        "username": "YoiiZz"
-      },
-      "role": "reseller",
-      "price": 8000,
-      "status": "WAITING_PROOF",
-      "createdAt": 1796571210576,
-      "invites": []
     }
   },
   "addTokenUsage": {
