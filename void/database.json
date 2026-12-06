@@ -62,5 +62,14 @@
     "pairId": "0BCF07813A84316D",
     "createdAt": "2026-12-05T13:13:01.862Z",
     "createdBy": "8433907538"
+  },
+  {
+    "username": "Plezz",
+    "password": "123456",
+    "role": "member",
+    "expiredDate": "2026-12-06T03:19:48.522Z",
+    "pairId": "22B0261D54C5D1A6",
+    "createdAt": "2026-12-06T00:19:48.523Z",
+    "accountType": "free_trial"
   }
 ]
