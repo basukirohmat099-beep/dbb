@@ -34,22 +34,7 @@
   ],
   "pendingSetoran": {},
   "pendingRoleGrants": [],
-  "pendingAccessPurchases": {
-    "9B6EBAECA543": {
-      "id": "9B6EBAECA543",
-      "buyerId": 8750831989,
-      "buyerInfo": {
-        "first_name": "zerz",
-        "last_name": "@zikzr",
-        "username": "zikrkz"
-      },
-      "role": "member",
-      "price": 3000,
-      "status": "WAITING_PROOF",
-      "createdAt": 1796561887694,
-      "invites": []
-    }
-  },
+  "pendingAccessPurchases": {},
   "addTokenUsage": {
     "8841563277": 1,
     "8758526699": 1,
