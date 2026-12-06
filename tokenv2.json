@@ -40,7 +40,11 @@
     "8706087964": 1,
     "7072390886": 1
   },
-  "ckeySelfUsage": {},
+  "ckeySelfUsage": {
+    "1404380948": {
+      "member": 1
+    }
+  },
   "ckeyBuyerUsage": {},
   "ckeyExtraQuota": {},
   "telegramUsers": {
