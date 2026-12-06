@@ -34,7 +34,22 @@
   ],
   "pendingSetoran": {},
   "pendingRoleGrants": [],
-  "pendingAccessPurchases": {},
+  "pendingAccessPurchases": {
+    "360DB91038A4": {
+      "id": "360DB91038A4",
+      "buyerId": 8750831989,
+      "buyerInfo": {
+        "first_name": "zerz",
+        "last_name": "@zikzr",
+        "username": "zikrkz"
+      },
+      "role": "owner",
+      "price": 25000,
+      "status": "WAITING_PROOF",
+      "createdAt": 1796561915191,
+      "invites": []
+    }
+  },
   "addTokenUsage": {
     "8841563277": 1,
     "8758526699": 1,
