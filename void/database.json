@@ -79,5 +79,14 @@
     "role": "owner",
     "expiredDate": "2029-08-31",
     "pairId": "0A3B51803DFE965F"
+  },
+  {
+    "username": "ranz",
+    "password": "099899",
+    "role": "member",
+    "expiredDate": "2026-12-06T13:31:59.121Z",
+    "pairId": "1581D8F792BE9DBF",
+    "createdAt": "2026-12-06T10:31:59.121Z",
+    "accountType": "free_trial"
   }
 ]
