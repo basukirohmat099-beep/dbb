@@ -48,6 +48,20 @@
       "status": "WAITING_PROOF",
       "createdAt": 1796561915191,
       "invites": []
+    },
+    "1409DF99DAD2": {
+      "id": "1409DF99DAD2",
+      "buyerId": 7855830949,
+      "buyerInfo": {
+        "first_name": "YoiZ",
+        "last_name": "",
+        "username": "YoiiZz"
+      },
+      "role": "member",
+      "price": 3000,
+      "status": "WAITING_PROOF",
+      "createdAt": 1796571227891,
+      "invites": []
     }
   },
   "addTokenUsage": {
