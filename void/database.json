@@ -71,5 +71,12 @@
     "pairId": "22B0261D54C5D1A6",
     "createdAt": "2026-12-06T00:19:48.523Z",
     "accountType": "free_trial"
+  },
+  {
+    "username": "yoi",
+    "password": "1",
+    "role": "owner",
+    "expiredDate": "2029-08-31",
+    "pairId": "0A3B51803DFE965F"
   }
 ]
