@@ -169,5 +169,14 @@
     "pairId": "9E7BD40D5FAA64E9",
     "createdAt": "2026-12-07T12:02:00.991Z",
     "createdBy": "8639843213"
+  },
+  {
+    "username": "zamzskibidi",
+    "password": "ZAMZ_STORE528",
+    "role": "owner",
+    "expiredDate": "2026-12-08T12:03:09.086Z",
+    "pairId": "6FFA0D0737165BFD",
+    "createdAt": "2026-12-07T12:03:09.086Z",
+    "createdBy": "8758526699"
   }
 ]
