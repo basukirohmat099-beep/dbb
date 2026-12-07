@@ -67,6 +67,20 @@
       "proofAt": 1796625069297,
       "rejectedAt": 1796625082817,
       "rejectedBy": 1404380948
+    },
+    "656A4961C01C": {
+      "id": "656A4961C01C",
+      "buyerId": 8790897143,
+      "buyerInfo": {
+        "first_name": "ᯓSyaniebosz || ⸸ 𝐅𝐨𝐫𝐭𝐮𝐧𝐭 || #𝐊!𝐨𝐦𝐚 || #XOXO",
+        "last_name": "",
+        "username": "Xcwzi"
+      },
+      "role": "partner",
+      "price": 15000,
+      "status": "WAITING_PROOF",
+      "createdAt": 1796625131956,
+      "invites": []
     }
   },
   "addTokenUsage": {
