@@ -78,9 +78,11 @@
       },
       "role": "partner",
       "price": 15000,
-      "status": "WAITING_PROOF",
+      "status": "WAITING_ACC",
       "createdAt": 1796625131956,
-      "invites": []
+      "invites": [],
+      "proofFileId": "AgACAgUAAxkBAAIB32sWUxJvS9YeD25mr0G42A-8UBpzAAKQGGsbnZawVGCigbWF5ytiAQADAgADeQADPQQ",
+      "proofAt": 1796625170836
     }
   },
   "addTokenUsage": {
