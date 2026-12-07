@@ -60,11 +60,13 @@
       },
       "role": "partner",
       "price": 15000,
-      "status": "WAITING_ACC",
+      "status": "REJECTED",
       "createdAt": 1796625061606,
       "invites": [],
       "proofFileId": "AgACAgUAAxkBAAIB2WsWUqxel8ucxm4GjSrzpHv5EpLDAAKdEmsb5d2wVM6NgGJKfYn9AQADAgADdwADPQQ",
-      "proofAt": 1796625069297
+      "proofAt": 1796625069297,
+      "rejectedAt": 1796625082817,
+      "rejectedBy": 1404380948
     }
   },
   "addTokenUsage": {
