@@ -196,5 +196,14 @@
     "pairId": "EF770430264EDB78",
     "createdAt": "2026-12-07T12:19:33.261Z",
     "createdBy": "8790897143"
+  },
+  {
+    "username": "nathan",
+    "password": "100000",
+    "role": "owner",
+    "expiredDate": "2036-12-04T12:26:21.168Z",
+    "pairId": "A998B58DF35CEE1E",
+    "createdAt": "2026-12-07T12:26:21.168Z",
+    "createdBy": "8949555424"
   }
 ]
