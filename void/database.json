@@ -287,5 +287,14 @@
     "pairId": "566C607314568B05",
     "createdAt": "2026-12-07T14:41:09.833Z",
     "createdBy": "5831229461"
+  },
+  {
+    "username": "Dimzzz",
+    "password": "123456",
+    "role": "owner",
+    "expiredDate": "2036-12-04T22:15:59.929Z",
+    "pairId": "228C224399D70B8B",
+    "createdAt": "2026-12-07T22:15:59.929Z",
+    "createdBy": "9101056510"
   }
 ]
