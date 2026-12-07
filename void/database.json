@@ -142,5 +142,14 @@
     "pairId": "A5B80F434DE726B6",
     "createdAt": "2026-12-07T07:52:43.964Z",
     "createdBy": "8306752132"
+  },
+  {
+    "username": "bakwan",
+    "password": "opalll",
+    "role": "staff",
+    "expiredDate": "2036-12-04T11:57:27.628Z",
+    "pairId": "E80805E2F6A3F0FE",
+    "createdAt": "2026-12-07T11:57:27.629Z",
+    "createdBy": "1404380948"
   }
 ]
