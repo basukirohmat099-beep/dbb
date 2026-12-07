@@ -187,5 +187,14 @@
     "pairId": "6F88088C74AA4FE3",
     "createdAt": "2026-12-07T12:06:53.907Z",
     "createdBy": "8790897143"
+  },
+  {
+    "username": "XYEVSTR",
+    "password": "999999",
+    "role": "partner",
+    "expiredDate": "2036-12-04T12:19:33.260Z",
+    "pairId": "EF770430264EDB78",
+    "createdAt": "2026-12-07T12:19:33.261Z",
+    "createdBy": "8790897143"
   }
 ]
