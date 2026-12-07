@@ -232,5 +232,14 @@
     "pairId": "A49E4F45CE1310C6",
     "createdAt": "2026-12-07T12:45:38.686Z",
     "createdBy": "8442566026"
+  },
+  {
+    "username": "Taufikmaulanasaputra",
+    "password": "123456",
+    "role": "member",
+    "expiredDate": "2036-12-04T12:59:27.901Z",
+    "pairId": "70A9B217C9C8D587",
+    "createdAt": "2026-12-07T12:59:27.901Z",
+    "createdBy": "8921107871"
   }
 ]
