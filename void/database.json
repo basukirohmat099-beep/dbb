@@ -124,5 +124,14 @@
     "pairId": "678543492A6BD4EA",
     "createdAt": "2026-12-07T05:38:33.594Z",
     "accountType": "free_trial"
+  },
+  {
+    "username": "Plezzproject",
+    "password": "100514",
+    "role": "owner",
+    "expiredDate": "2029-09-01T07:50:48.846Z",
+    "pairId": "6D0A90DA9CB6324E",
+    "createdAt": "2026-12-07T07:50:48.847Z",
+    "createdBy": "8306752132"
   }
 ]
