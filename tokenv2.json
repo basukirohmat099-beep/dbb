@@ -36,7 +36,16 @@
     "9011379589:AAHo8eEqcUEZgEdM9L0X0gNmSnE021lHArU",
     "9046308487:AAGmrSCLpIMXlh1Nwwim1IKlKOBARR57tYQ"
   ],
-  "pendingSetoran": {},
+  "pendingSetoran": {
+    "1404380948": {
+      "role": "partner",
+      "roleName": "Partner",
+      "name": "Бакван 𝟏𝟗𝟒𝟓",
+      "username": "@bakwanloavv",
+      "status": "WAITING_BUYER_USERNAME",
+      "createdAt": 1796645686405
+    }
+  },
   "pendingRoleGrants": [],
   "pendingAccessPurchases": {
     "360DB91038A4": {
