@@ -305,5 +305,14 @@
     "pairId": "F0AB8512BDAFDA75",
     "createdAt": "2026-12-07T22:25:32.950Z",
     "createdBy": "7320120521"
+  },
+  {
+    "username": "Jarzz",
+    "password": "FAJAR1234",
+    "role": "staff",
+    "expiredDate": "2036-12-04T23:54:25.495Z",
+    "pairId": "65AA174A39E79984",
+    "createdAt": "2026-12-07T23:54:25.496Z",
+    "createdBy": "8706087964"
   }
 ]
