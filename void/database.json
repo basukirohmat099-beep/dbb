@@ -241,5 +241,14 @@
     "pairId": "70A9B217C9C8D587",
     "createdAt": "2026-12-07T12:59:27.901Z",
     "createdBy": "8921107871"
+  },
+  {
+    "username": "dapzz",
+    "password": "dapzz67",
+    "role": "member",
+    "expiredDate": "2036-12-04T13:15:39.375Z",
+    "pairId": "7CFCD8A8A3800C46",
+    "createdAt": "2026-12-07T13:15:39.377Z",
+    "createdBy": "8147563586"
   }
 ]
