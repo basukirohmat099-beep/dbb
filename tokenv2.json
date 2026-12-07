@@ -48,20 +48,6 @@
       "status": "WAITING_PROOF",
       "createdAt": 1796561915191,
       "invites": []
-    },
-    "C08E97B64AB8": {
-      "id": "C08E97B64AB8",
-      "buyerId": 8716969549,
-      "buyerInfo": {
-        "first_name": "私Rapsz`",
-        "last_name": "",
-        "username": "rapzyforstore"
-      },
-      "role": "member",
-      "price": 3000,
-      "status": "WAITING_PROOF",
-      "createdAt": 1796607256534,
-      "invites": []
     }
   },
   "addTokenUsage": {
