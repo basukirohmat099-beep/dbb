@@ -133,5 +133,14 @@
     "pairId": "6D0A90DA9CB6324E",
     "createdAt": "2026-12-07T07:50:48.847Z",
     "createdBy": "8306752132"
+  },
+  {
+    "username": "RANZZ",
+    "password": "099888",
+    "role": "admin",
+    "expiredDate": "2029-09-01T07:52:43.963Z",
+    "pairId": "A5B80F434DE726B6",
+    "createdAt": "2026-12-07T07:52:43.964Z",
+    "createdBy": "8306752132"
   }
 ]
