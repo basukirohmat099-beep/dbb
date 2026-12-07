@@ -39,24 +39,7 @@
     "9046308487:AAGmrSCLpIMXlh1Nwwim1IKlKOBARR57tYQ"
   ],
   "pendingSetoran": {},
-  "pendingRoleGrants": [
-    {
-      "buyerUsername": "@Xcwzi",
-      "buyerUsernameClean": "xcwzi",
-      "role": "partner",
-      "roleName": "Partner",
-      "payerUserId": 1404380948,
-      "payerName": "Бакван 𝟏𝟗𝟒𝟓",
-      "approvedBy": "Бакван 𝟏𝟗𝟒𝟓",
-      "approvedAt": 1796645737427,
-      "inviteLink": "https://t.me/+68bm6_wJBrY0Yzg1",
-      "inviteGroupId": "-1004264056989",
-      "inviteExpiresAt": 1796732137766,
-      "joinApproved": true,
-      "joinedAt": 1796645839132,
-      "joinedUserId": 8790897143
-    }
-  ],
+  "pendingRoleGrants": [],
   "pendingAccessPurchases": {
     "360DB91038A4": {
       "id": "360DB91038A4",
