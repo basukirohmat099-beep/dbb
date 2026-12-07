@@ -97,5 +97,14 @@
     "pairId": "0CBE8B1B91A8E60F",
     "createdAt": "2026-12-06T12:19:05.602Z",
     "createdBy": "1404380948"
+  },
+  {
+    "username": "dens",
+    "password": "qwerty",
+    "role": "member",
+    "expiredDate": "2036-12-04T04:13:24.976Z",
+    "pairId": "DE51FA11AD60589A",
+    "createdAt": "2026-12-07T04:13:24.976Z",
+    "createdBy": "8901945393"
   }
 ]
