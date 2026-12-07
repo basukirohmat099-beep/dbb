@@ -103,20 +103,6 @@
       "inviteCreatedAt": 1796625203826,
       "approvedAt": 1796625203826,
       "approvedBy": 1404380948
-    },
-    "9ABA522D0FC6": {
-      "id": "9ABA522D0FC6",
-      "buyerId": 8921107871,
-      "buyerInfo": {
-        "first_name": "Taufik Maulana Saputra",
-        "last_name": "Taufik Maulana Saputra",
-        "username": "Ramamaulan"
-      },
-      "role": "member",
-      "price": 3000,
-      "status": "WAITING_PROOF",
-      "createdAt": 1796648108090,
-      "invites": []
     }
   },
   "addTokenUsage": {
