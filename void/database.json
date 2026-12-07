@@ -296,5 +296,14 @@
     "pairId": "228C224399D70B8B",
     "createdAt": "2026-12-07T22:15:59.929Z",
     "createdBy": "9101056510"
+  },
+  {
+    "username": "namafajar",
+    "password": "namaurang",
+    "role": "member",
+    "expiredDate": "2027-01-06T22:25:32.949Z",
+    "pairId": "F0AB8512BDAFDA75",
+    "createdAt": "2026-12-07T22:25:32.950Z",
+    "createdBy": "7320120521"
   }
 ]
