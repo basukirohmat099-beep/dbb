@@ -118,7 +118,11 @@
       "owner": 1
     }
   },
-  "ckeyBuyerUsage": {},
+  "ckeyBuyerUsage": {
+    "8306752132": {
+      "admin": 1
+    }
+  },
   "ckeyExtraQuota": {},
   "telegramUsers": {
     "xyzyanzzi": 7565486613,
