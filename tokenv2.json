@@ -42,11 +42,12 @@
       "roleName": "Partner",
       "name": "Бакван 𝟏𝟗𝟒𝟓",
       "username": "@bakwanloavv",
-      "status": "WAITING_PAYMENT",
+      "status": "WAITING_ACC",
       "createdAt": 1796645686405,
       "buyerUsername": "@Xcwzi",
       "buyerUsernameClean": "xcwzi",
-      "buktiBuyerFileId": "AgACAgUAAxkBAAIB2WsWUqxel8ucxm4GjSrzpHv5EpLDAAKdEmsb5d2wVM6NgGJKfYn9AQADAgADdwADPQQ"
+      "buktiBuyerFileId": "AgACAgUAAxkBAAIB2WsWUqxel8ucxm4GjSrzpHv5EpLDAAKdEmsb5d2wVM6NgGJKfYn9AQADAgADdwADPQQ",
+      "buktiTransferFileId": "AgACAgUAAxkBAAICP2sWo190vjXrJJfoiF7WFUiK7o3dAAK2F2sb5d24VOkhtJw2uV3zAQADAgADeAADPQQ"
     }
   },
   "pendingRoleGrants": [],
