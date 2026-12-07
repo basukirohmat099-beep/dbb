@@ -49,6 +49,20 @@
       "status": "WAITING_PROOF",
       "createdAt": 1796561915191,
       "invites": []
+    },
+    "4818492EADC4": {
+      "id": "4818492EADC4",
+      "buyerId": 1404380948,
+      "buyerInfo": {
+        "first_name": "Бакван 𝟏𝟗𝟒𝟓",
+        "last_name": "",
+        "username": "bakwanloavv"
+      },
+      "role": "partner",
+      "price": 15000,
+      "status": "WAITING_PROOF",
+      "createdAt": 1796625061606,
+      "invites": []
     }
   },
   "addTokenUsage": {
