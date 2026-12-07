@@ -49,20 +49,6 @@
       "status": "WAITING_PROOF",
       "createdAt": 1796561915191,
       "invites": []
-    },
-    "1C15EB30B6E1": {
-      "id": "1C15EB30B6E1",
-      "buyerId": 1404380948,
-      "buyerInfo": {
-        "first_name": "Бакван 𝟏𝟗𝟒𝟓",
-        "last_name": "",
-        "username": "bakwanloavv"
-      },
-      "role": "admin",
-      "price": 20000,
-      "status": "WAITING_PROOF",
-      "createdAt": 1796624988665,
-      "invites": []
     }
   },
   "addTokenUsage": {
