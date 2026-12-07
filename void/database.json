@@ -223,5 +223,14 @@
     "pairId": "C3A036DD03FE8D3E",
     "createdAt": "2026-12-07T12:36:15.420Z",
     "createdBy": "8949555424"
+  },
+  {
+    "username": "Zamm123",
+    "password": "ZammVip123",
+    "role": "member",
+    "expiredDate": "2029-09-02T12:45:38.685Z",
+    "pairId": "A49E4F45CE1310C6",
+    "createdAt": "2026-12-07T12:45:38.686Z",
+    "createdBy": "8442566026"
   }
 ]
