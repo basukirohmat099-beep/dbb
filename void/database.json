@@ -160,5 +160,14 @@
     "pairId": "716CA62AAE5EC6CB",
     "createdAt": "2026-12-07T12:01:19.335Z",
     "createdBy": "8458577526"
+  },
+  {
+    "username": "jbn",
+    "password": "str123",
+    "role": "member",
+    "expiredDate": "2036-12-04T12:02:00.991Z",
+    "pairId": "9E7BD40D5FAA64E9",
+    "createdAt": "2026-12-07T12:02:00.991Z",
+    "createdBy": "8639843213"
   }
 ]
