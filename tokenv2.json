@@ -107,6 +107,20 @@
       "inviteCreatedAt": 1796625203826,
       "approvedAt": 1796625203826,
       "approvedBy": 1404380948
+    },
+    "C4F7AFA98522": {
+      "id": "C4F7AFA98522",
+      "buyerId": 9053207074,
+      "buyerInfo": {
+        "first_name": "반어드민스타 💥",
+        "last_name": "",
+        "username": "VanzKiw"
+      },
+      "role": "moderator",
+      "price": 30000,
+      "status": "WAITING_PROOF",
+      "createdAt": 1796716014496,
+      "invites": []
     }
   },
   "addTokenUsage": {
