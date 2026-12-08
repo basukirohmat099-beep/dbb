@@ -121,6 +121,20 @@
       "status": "WAITING_PROOF",
       "createdAt": 1796716014496,
       "invites": []
+    },
+    "6773EB29D536": {
+      "id": "6773EB29D536",
+      "buyerId": 7976059122,
+      "buyerInfo": {
+        "first_name": "𝑲𝒚𝒚𝒌¡ 𝑳𝒖𝒙𝒖𝒓𝒚𝒐𝒖𝒛 #𝑯𝑺𝟕𝟕 | BONTEN 卍 𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭𑲭",
+        "last_name": "",
+        "username": "Nekiik"
+      },
+      "role": "member",
+      "price": 3000,
+      "status": "WAITING_PROOF",
+      "createdAt": 1796769557435,
+      "invites": []
     }
   },
   "addTokenUsage": {
