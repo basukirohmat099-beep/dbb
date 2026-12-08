@@ -53,11 +53,12 @@
       "roleName": "Partner",
       "name": "#xyanzz! 𝐎𝐟𝐟𝐢𝐜𝐢𝐚𝐥 [ REHAT ]",
       "username": "@xyzyanzzi",
-      "status": "WAITING_PAYMENT",
+      "status": "WAITING_ACC",
       "createdAt": 1796712040627,
       "buyerUsername": "@xyzyanze",
       "buyerUsernameClean": "xyzyanze",
-      "buktiBuyerFileId": "AgACAgUAAxkBAAIDIGsXppCg2ORN0RgRuv2I681EATxsAAIIGGsbJL7AVK_rvi7rW00XAQADAgADeQADPQQ"
+      "buktiBuyerFileId": "AgACAgUAAxkBAAIDIGsXppCg2ORN0RgRuv2I681EATxsAAIIGGsbJL7AVK_rvi7rW00XAQADAgADeQADPQQ",
+      "buktiTransferFileId": "AgACAgUAAxkBAAIDImsXpp46lK0SR_bQfd4Nax-saSE7AAIJGGsbJL7AVCJ-bkU7BoMqAQADAgADeQADPQQ"
     }
   },
   "pendingRoleGrants": [],
