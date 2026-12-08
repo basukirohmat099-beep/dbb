@@ -331,5 +331,14 @@
     "pairId": "0D9FA8644FFE5F2D",
     "createdAt": "2026-12-08T06:23:07.507Z",
     "createdBy": "1404380948"
+  },
+  {
+    "username": "DEXXACZ",
+    "password": "12345678",
+    "role": "member",
+    "expiredDate": "2026-12-08T10:31:56.578Z",
+    "pairId": "62E22A16B3165BA6",
+    "createdAt": "2026-12-08T07:31:56.579Z",
+    "accountType": "free_trial"
   }
 ]
