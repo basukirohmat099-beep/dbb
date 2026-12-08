@@ -46,21 +46,23 @@
     "9046308487:AAGmrSCLpIMXlh1Nwwim1IKlKOBARR57tYQ",
     "100"
   ],
-  "pendingSetoran": {
-    "1404380948": {
-      "role": "mods",
-      "roleName": "Moderator",
-      "name": "Бакван 𝟏𝟗𝟒𝟓",
-      "username": "@bakwanloavv",
-      "status": "WAITING_ACC",
-      "createdAt": 1796711509033,
+  "pendingSetoran": {},
+  "pendingRoleGrants": [
+    {
       "buyerUsername": "@Xcwzi",
       "buyerUsernameClean": "xcwzi",
-      "buktiBuyerFileId": "AgACAgUAAyEFAAThFBNFAAIF22sXpHe4ReCgA2pXFbGZwody2ALBAAIuFmsbHy7BVHxfR8tEaPsJAQADAgADdwADPQQ",
-      "buktiTransferFileId": "AgACAgUAAyEFAAThFBNFAAIF3WsXpQM-o2PUrzI-ivJe8moNncl6AAIwFmsbHy7BVICKlPqeW3e0AQADAgADdwADPQQ"
+      "role": "mods",
+      "roleName": "Moderator",
+      "payerUserId": 1404380948,
+      "payerName": "Бакван 𝟏𝟗𝟒𝟓",
+      "approvedBy": "Бакван 𝟏𝟗𝟒𝟓",
+      "approvedAt": 1796711691200,
+      "inviteLink": "https://t.me/+s6ATRuQijfhlNzFl",
+      "inviteGroupId": "-1004264056989",
+      "inviteExpiresAt": 1796798091543,
+      "joinApproved": false
     }
-  },
-  "pendingRoleGrants": [],
+  ],
   "pendingAccessPurchases": {
     "360DB91038A4": {
       "id": "360DB91038A4",
