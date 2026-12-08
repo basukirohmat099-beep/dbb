@@ -104,6 +104,20 @@
       "inviteCreatedAt": 1796625203826,
       "approvedAt": 1796625203826,
       "approvedBy": 1404380948
+    },
+    "846DCD02FC10": {
+      "id": "846DCD02FC10",
+      "buyerId": 8790897143,
+      "buyerInfo": {
+        "first_name": "ᯓSyaniebosz || 𝐍𝐞𝐜𝐫𝐨 𝟏𝟗𝟒𝟓 ||⸸ 𝐅𝐨𝐫𝐭𝐮𝐧𝐭",
+        "last_name": "",
+        "username": "Xcwzi"
+      },
+      "role": "moderator",
+      "price": 30000,
+      "status": "WAITING_PROOF",
+      "createdAt": 1796706288128,
+      "invites": []
     }
   },
   "addTokenUsage": {
