@@ -46,7 +46,16 @@
     "9046308487:AAGmrSCLpIMXlh1Nwwim1IKlKOBARR57tYQ",
     "100"
   ],
-  "pendingSetoran": {},
+  "pendingSetoran": {
+    "1404380948": {
+      "role": "mods",
+      "roleName": "Moderator",
+      "name": "Бакван 𝟏𝟗𝟒𝟓",
+      "username": "@bakwanloavv",
+      "status": "WAITING_BUYER_USERNAME",
+      "createdAt": 1796711509033
+    }
+  },
   "pendingRoleGrants": [],
   "pendingAccessPurchases": {
     "360DB91038A4": {
