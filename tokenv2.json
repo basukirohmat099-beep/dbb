@@ -47,21 +47,23 @@
     "9046308487:AAGmrSCLpIMXlh1Nwwim1IKlKOBARR57tYQ",
     "100"
   ],
-  "pendingSetoran": {
-    "7565486613": {
-      "role": "partner",
-      "roleName": "Partner",
-      "name": "#xyanzz! 𝐎𝐟𝐟𝐢𝐜𝐢𝐚𝐥 [ REHAT ]",
-      "username": "@xyzyanzzi",
-      "status": "WAITING_ACC",
-      "createdAt": 1796712040627,
+  "pendingSetoran": {},
+  "pendingRoleGrants": [
+    {
       "buyerUsername": "@xyzyanze",
       "buyerUsernameClean": "xyzyanze",
-      "buktiBuyerFileId": "AgACAgUAAxkBAAIDIGsXppCg2ORN0RgRuv2I681EATxsAAIIGGsbJL7AVK_rvi7rW00XAQADAgADeQADPQQ",
-      "buktiTransferFileId": "AgACAgUAAxkBAAIDImsXpp46lK0SR_bQfd4Nax-saSE7AAIJGGsbJL7AVCJ-bkU7BoMqAQADAgADeQADPQQ"
+      "role": "partner",
+      "roleName": "Partner",
+      "payerUserId": 7565486613,
+      "payerName": "#xyanzz! 𝐎𝐟𝐟𝐢𝐜𝐢𝐚𝐥 [ REHAT ]",
+      "approvedBy": "#xyanzz! 𝐎𝐟𝐟𝐢𝐜𝐢𝐚𝐥 [ REHAT ]",
+      "approvedAt": 1796712103508,
+      "inviteLink": "https://t.me/+LlRJKjNUhG4zMjdl",
+      "inviteGroupId": "-1004264056989",
+      "inviteExpiresAt": 1796798503857,
+      "joinApproved": false
     }
-  },
-  "pendingRoleGrants": [],
+  ],
   "pendingAccessPurchases": {
     "360DB91038A4": {
       "id": "360DB91038A4",
