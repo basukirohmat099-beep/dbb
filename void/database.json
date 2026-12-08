@@ -349,5 +349,14 @@
     "pairId": "E9377287178682DB",
     "createdAt": "2026-12-08T08:27:40.702Z",
     "createdBy": "9101056510"
+  },
+  {
+    "username": "KingDirzz",
+    "password": "123456",
+    "role": "member",
+    "expiredDate": "2036-12-05T08:33:20.526Z",
+    "pairId": "492ED7299EA18321",
+    "createdAt": "2026-12-08T08:33:20.527Z",
+    "createdBy": "8986740494"
   }
 ]
