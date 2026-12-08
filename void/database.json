@@ -315,5 +315,12 @@
     "pairId": "65AA174A39E79984",
     "createdAt": "2026-12-07T23:54:25.496Z",
     "createdBy": "8706087964"
+  },
+  {
+    "username": "Sons",
+    "password": "1212",
+    "role": "reseller",
+    "expiredDate": "2029-09-02",
+    "pairId": "2528EE3247762B87"
   }
 ]
