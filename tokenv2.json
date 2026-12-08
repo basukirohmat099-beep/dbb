@@ -49,24 +49,7 @@
     "100"
   ],
   "pendingSetoran": {},
-  "pendingRoleGrants": [
-    {
-      "buyerUsername": "@xyzyanze",
-      "buyerUsernameClean": "xyzyanze",
-      "role": "partner",
-      "roleName": "Partner",
-      "payerUserId": 7565486613,
-      "payerName": "#xyanzz! 𝐎𝐟𝐟𝐢𝐜𝐢𝐚𝐥 [ REHAT ]",
-      "approvedBy": "#xyanzz! 𝐎𝐟𝐟𝐢𝐜𝐢𝐚𝐥 [ REHAT ]",
-      "approvedAt": 1796712103508,
-      "inviteLink": "https://t.me/+LlRJKjNUhG4zMjdl",
-      "inviteGroupId": "-1004264056989",
-      "inviteExpiresAt": 1796798503857,
-      "joinApproved": true,
-      "joinedAt": 1796712129139,
-      "joinedUserId": 8568794754
-    }
-  ],
+  "pendingRoleGrants": [],
   "pendingAccessPurchases": {
     "360DB91038A4": {
       "id": "360DB91038A4",
