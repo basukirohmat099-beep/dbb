@@ -322,5 +322,14 @@
     "role": "reseller",
     "expiredDate": "2029-09-02",
     "pairId": "2528EE3247762B87"
+  },
+  {
+    "username": "xyevaje",
+    "password": "123456",
+    "role": "moderator",
+    "expiredDate": "2036-12-05T06:23:07.506Z",
+    "pairId": "0D9FA8644FFE5F2D",
+    "createdAt": "2026-12-08T06:23:07.507Z",
+    "createdBy": "1404380948"
   }
 ]
