@@ -52,10 +52,11 @@
       "roleName": "Moderator",
       "name": "Бакван 𝟏𝟗𝟒𝟓",
       "username": "@bakwanloavv",
-      "status": "WAITING_BUYER_PROOF",
+      "status": "WAITING_PAYMENT",
       "createdAt": 1796711509033,
       "buyerUsername": "@Xcwzi",
-      "buyerUsernameClean": "xcwzi"
+      "buyerUsernameClean": "xcwzi",
+      "buktiBuyerFileId": "AgACAgUAAyEFAAThFBNFAAIF22sXpHe4ReCgA2pXFbGZwody2ALBAAIuFmsbHy7BVHxfR8tEaPsJAQADAgADdwADPQQ"
     }
   },
   "pendingRoleGrants": [],
