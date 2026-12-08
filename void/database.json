@@ -367,5 +367,14 @@
     "pairId": "362C6E340BAACD01",
     "createdAt": "2026-12-08T08:33:58.312Z",
     "createdBy": "9101056510"
+  },
+  {
+    "username": "ajg1sjis",
+    "password": "ajg1sjis",
+    "role": "member",
+    "expiredDate": "2026-12-08T11:34:02.655Z",
+    "pairId": "E17716BC9B6F35C1",
+    "createdAt": "2026-12-08T08:34:02.655Z",
+    "accountType": "free_trial"
   }
 ]
