@@ -450,5 +450,14 @@
     "pairId": "BCA498D776C9DAA4",
     "createdAt": "2026-12-09T12:33:20.718Z",
     "accountType": "free_trial"
+  },
+  {
+    "username": "Anto123",
+    "password": "Anto123",
+    "role": "member",
+    "expiredDate": "2026-12-09T19:48:20.201Z",
+    "pairId": "8C314DD4EAC58250",
+    "createdAt": "2026-12-09T16:48:20.201Z",
+    "accountType": "free_trial"
   }
 ]
