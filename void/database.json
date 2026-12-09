@@ -376,5 +376,14 @@
     "pairId": "E17716BC9B6F35C1",
     "createdAt": "2026-12-08T08:34:02.655Z",
     "accountType": "free_trial"
+  },
+  {
+    "username": "CUNNOS",
+    "password": "12345678",
+    "role": "member",
+    "expiredDate": "2026-12-09T05:45:31.588Z",
+    "pairId": "C9115F3265A93306",
+    "createdAt": "2026-12-09T02:45:31.588Z",
+    "accountType": "free_trial"
   }
 ]
