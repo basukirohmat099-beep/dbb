@@ -414,5 +414,14 @@
     "pairId": "B76AA9E6B4F2F613",
     "createdAt": "2026-12-09T07:54:08.838Z",
     "createdBy": "8965016512"
+  },
+  {
+    "username": "sanprstt",
+    "password": "100000",
+    "role": "owner",
+    "expiredDate": "2036-12-06T09:21:34.812Z",
+    "pairId": "C4251B414B741F1F",
+    "createdAt": "2026-12-09T09:21:34.813Z",
+    "createdBy": "8949555424"
   }
 ]
