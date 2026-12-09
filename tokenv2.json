@@ -165,20 +165,6 @@
       "status": "WAITING_PROOF",
       "createdAt": 1796811599565,
       "invites": []
-    },
-    "B645B2D76976": {
-      "id": "B645B2D76976",
-      "buyerId": 8637009913,
-      "buyerInfo": {
-        "first_name": "Ranvi4",
-        "last_name": "",
-        "username": "Ranvi4"
-      },
-      "role": "member",
-      "price": 3000,
-      "status": "WAITING_PROOF",
-      "createdAt": 1796813232015,
-      "invites": []
     }
   },
   "addTokenUsage": {
