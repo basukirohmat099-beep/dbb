@@ -121,20 +121,6 @@
       "status": "WAITING_PROOF",
       "createdAt": 1796716014496,
       "invites": []
-    },
-    "812AB4D50D60": {
-      "id": "812AB4D50D60",
-      "buyerId": 9158408971,
-      "buyerInfo": {
-        "first_name": "𝖓𝖔𝖗𝖙𝖍 #K!oma 愛 𝑶𝟐𝑯",
-        "last_name": "",
-        "username": "Northrajaiblis"
-      },
-      "role": "reseller",
-      "price": 8000,
-      "status": "WAITING_PROOF",
-      "createdAt": 1796793904468,
-      "invites": []
     }
   },
   "addTokenUsage": {
