@@ -432,14 +432,5 @@
     "pairId": "0234D9043A6AE869",
     "createdAt": "2026-12-09T09:22:01.491Z",
     "createdBy": "8949555424"
-  },
-  {
-    "username": "kaika",
-    "password": "kakamiw",
-    "role": "member",
-    "expiredDate": "2026-12-10T10:06:12.748Z",
-    "pairId": "F8EF05620A27D438",
-    "createdAt": "2026-12-09T10:06:12.749Z",
-    "createdBy": "8545016113"
   }
 ]
