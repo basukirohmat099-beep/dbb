@@ -137,6 +137,20 @@
       "status": "WAITING_PROOF",
       "createdAt": 1796798132863,
       "invites": []
+    },
+    "23ACAAEAD9B6": {
+      "id": "23ACAAEAD9B6",
+      "buyerId": 7516804415,
+      "buyerInfo": {
+        "first_name": ".",
+        "last_name": "",
+        "username": ""
+      },
+      "role": "owner",
+      "price": 25000,
+      "status": "WAITING_PROOF",
+      "createdAt": 1796811596216,
+      "invites": []
     }
   },
   "addTokenUsage": {
