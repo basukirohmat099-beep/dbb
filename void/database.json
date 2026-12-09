@@ -432,5 +432,14 @@
     "pairId": "0234D9043A6AE869",
     "createdAt": "2026-12-09T09:22:01.491Z",
     "createdBy": "8949555424"
+  },
+  {
+    "username": "WANJAY",
+    "password": "112233",
+    "role": "member",
+    "expiredDate": "2026-12-09T13:31:55.695Z",
+    "pairId": "2B91C1ED866A3AB6",
+    "createdAt": "2026-12-09T10:31:55.695Z",
+    "accountType": "free_trial"
   }
 ]
