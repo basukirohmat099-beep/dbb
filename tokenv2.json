@@ -121,6 +121,20 @@
       "status": "WAITING_PROOF",
       "createdAt": 1796716014496,
       "invites": []
+    },
+    "316DABB1088D": {
+      "id": "316DABB1088D",
+      "buyerId": 9158408971,
+      "buyerInfo": {
+        "first_name": "𝖓𝖔𝖗𝖙𝖍 #K!oma 愛 𝑶𝟐𝑯",
+        "last_name": "",
+        "username": "Northrajaiblis"
+      },
+      "role": "member",
+      "price": 3000,
+      "status": "WAITING_PROOF",
+      "createdAt": 1796790968766,
+      "invites": []
     }
   },
   "addTokenUsage": {
