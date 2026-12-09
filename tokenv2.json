@@ -135,6 +135,20 @@
       "status": "WAITING_PROOF",
       "createdAt": 1796798127953,
       "invites": []
+    },
+    "024F2F5616A3": {
+      "id": "024F2F5616A3",
+      "buyerId": 8758526699,
+      "buyerInfo": {
+        "first_name": "ᯓ 𝗭𝗔𝗠𝗭 𝗦𝗧𝗢𝗥𝗘 𝟮",
+        "last_name": "",
+        "username": "ZamzKangBugWa2"
+      },
+      "role": "member",
+      "price": 3000,
+      "status": "WAITING_PROOF",
+      "createdAt": 1796798132863,
+      "invites": []
     }
   },
   "addTokenUsage": {
