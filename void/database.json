@@ -423,5 +423,14 @@
     "pairId": "C4251B414B741F1F",
     "createdAt": "2026-12-09T09:21:34.813Z",
     "createdBy": "8949555424"
+  },
+  {
+    "username": "kaiizu",
+    "password": "100000",
+    "role": "moderator",
+    "expiredDate": "2036-12-06T09:22:01.490Z",
+    "pairId": "0234D9043A6AE869",
+    "createdAt": "2026-12-09T09:22:01.491Z",
+    "createdBy": "8949555424"
   }
 ]
