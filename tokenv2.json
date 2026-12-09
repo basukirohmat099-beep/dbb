@@ -179,20 +179,6 @@
       "status": "WAITING_PROOF",
       "createdAt": 1796813257386,
       "invites": []
-    },
-    "508F5B48313F": {
-      "id": "508F5B48313F",
-      "buyerId": 8579431452,
-      "buyerInfo": {
-        "first_name": "Gabino",
-        "last_name": "",
-        "username": ""
-      },
-      "role": "staff",
-      "price": 45000,
-      "status": "WAITING_PROOF",
-      "createdAt": 1796817339525,
-      "invites": []
     }
   },
   "addTokenUsage": {
