@@ -396,5 +396,14 @@
     "createdAt": "2026-12-09T04:34:06.280Z",
     "createdBy": "8758526699",
     "lastSend": 1796791259216
+  },
+  {
+    "username": "ferdian",
+    "password": "ferdian",
+    "role": "member",
+    "expiredDate": "2026-12-09T09:41:35.970Z",
+    "pairId": "5912136CB532DDDF",
+    "createdAt": "2026-12-09T06:41:35.970Z",
+    "accountType": "free_trial"
   }
 ]
