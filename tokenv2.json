@@ -291,6 +291,20 @@
       "status": "WAITING_PROOF",
       "createdAt": 1796910978493,
       "invites": []
+    },
+    "E742005A7376": {
+      "id": "E742005A7376",
+      "buyerId": 8545016113,
+      "buyerInfo": {
+        "first_name": "ZYNO DEV UPDATE 9 6 9 .js [rehat smape tahun baru]",
+        "last_name": "",
+        "username": "ZynoDeveloper"
+      },
+      "role": "member",
+      "price": 3000,
+      "status": "WAITING_PROOF",
+      "createdAt": 1796910995026,
+      "invites": []
     }
   },
   "addTokenUsage": {
