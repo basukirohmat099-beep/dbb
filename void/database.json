@@ -515,5 +515,14 @@
     "pairId": "69C1DF711DB7CB33",
     "createdAt": "2026-12-10T06:23:25.089Z",
     "accountType": "free_trial"
+  },
+  {
+    "username": "fahri222",
+    "password": "akko222",
+    "role": "member",
+    "expiredDate": "2026-12-11T12:12:05.636Z",
+    "pairId": "3A8A968879C1F936",
+    "createdAt": "2026-12-10T12:12:05.636Z",
+    "createdBy": "8527515580"
   }
 ]
