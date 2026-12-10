@@ -305,6 +305,20 @@
       "status": "WAITING_PROOF",
       "createdAt": 1796910995026,
       "invites": []
+    },
+    "47925D31D76B": {
+      "id": "47925D31D76B",
+      "buyerId": 7565486613,
+      "buyerInfo": {
+        "first_name": "#xyanzz! 𝐎𝐟𝐟𝐢𝐜𝐢𝐚𝐥",
+        "last_name": "",
+        "username": "xyzyanzzi"
+      },
+      "role": "reseller",
+      "price": 8000,
+      "status": "WAITING_PROOF",
+      "createdAt": 1796915150524,
+      "invites": []
     }
   },
   "addTokenUsage": {
