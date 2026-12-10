@@ -470,5 +470,14 @@
     "createdAt": "2026-12-10T03:14:10.609Z",
     "accountType": "free_trial",
     "lastSend": 1796872764540
+  },
+  {
+    "username": "renz124",
+    "password": "renz12",
+    "role": "member",
+    "expiredDate": "2026-12-10T07:26:22.771Z",
+    "pairId": "0140012ECB7193DB",
+    "createdAt": "2026-12-10T04:26:22.772Z",
+    "accountType": "free_trial"
   }
 ]
