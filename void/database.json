@@ -624,5 +624,14 @@
     "pairId": "ED433ADD7A9E0EB8",
     "createdAt": "2026-12-10T18:55:41.529Z",
     "accountType": "free_trial"
+  },
+  {
+    "username": "Rixz",
+    "password": "RixzStore1",
+    "role": "staff",
+    "expiredDate": "2029-09-04T20:40:59.248Z",
+    "pairId": "82DEE8DE9B44543D",
+    "createdAt": "2026-12-10T20:40:59.248Z",
+    "createdBy": "8737684896"
   }
 ]
