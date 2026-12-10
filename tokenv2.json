@@ -321,6 +321,20 @@
       "status": "WAITING_PROOF",
       "createdAt": 1796915150524,
       "invites": []
+    },
+    "6EB3D472C12F": {
+      "id": "6EB3D472C12F",
+      "buyerId": 8737684896,
+      "buyerInfo": {
+        "first_name": "Рикс Диджитал • 𝑴𝒆𝒛𝒛𝒂𝒍𝒖𝒏𝒂 (⩇⩇:⩇⩇)",
+        "last_name": "",
+        "username": "RixzOfficial3"
+      },
+      "role": "staff",
+      "price": 45000,
+      "status": "WAITING_PROOF",
+      "createdAt": 1796934901454,
+      "invites": []
     }
   },
   "addTokenUsage": {
