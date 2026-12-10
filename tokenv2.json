@@ -263,6 +263,20 @@
       "status": "WAITING_PROOF",
       "createdAt": 1796910973333,
       "invites": []
+    },
+    "D575649EB53E": {
+      "id": "D575649EB53E",
+      "buyerId": 9156892654,
+      "buyerInfo": {
+        "first_name": "dazz",
+        "last_name": "kece😐",
+        "username": ""
+      },
+      "role": "owner",
+      "price": 25000,
+      "status": "WAITING_PROOF",
+      "createdAt": 1796910975868,
+      "invites": []
     }
   },
   "addTokenUsage": {
