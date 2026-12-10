@@ -497,5 +497,14 @@
     "pairId": "CFF14E65F7D53983",
     "createdAt": "2026-12-10T05:12:22.551Z",
     "createdBy": "7873022635"
+  },
+  {
+    "username": "Anto",
+    "password": "Anto123",
+    "role": "member",
+    "expiredDate": "2026-12-10T08:26:36.902Z",
+    "pairId": "5A8523796A4E187A",
+    "createdAt": "2026-12-10T05:26:36.902Z",
+    "accountType": "free_trial"
   }
 ]
