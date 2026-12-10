@@ -615,5 +615,14 @@
     "pairId": "1CA9DC4F14425209",
     "createdAt": "2026-12-10T15:14:33.427Z",
     "createdBy": "shop-owner"
+  },
+  {
+    "username": "kontol",
+    "password": "111111",
+    "role": "member",
+    "expiredDate": "2026-12-10T21:55:41.529Z",
+    "pairId": "ED433ADD7A9E0EB8",
+    "createdAt": "2026-12-10T18:55:41.529Z",
+    "accountType": "free_trial"
   }
 ]
