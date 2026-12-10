@@ -588,5 +588,14 @@
     "pairId": "F035D5EE5E51821C",
     "createdAt": "2026-12-10T14:27:08.837Z",
     "createdBy": "7565486613"
+  },
+  {
+    "username": "akun",
+    "password": "Anto123",
+    "role": "member",
+    "expiredDate": "9999-12-31",
+    "pairId": "21DC6478E290926E",
+    "createdAt": "2026-12-10T15:02:37.073Z",
+    "createdBy": "shop-owner"
   }
 ]
