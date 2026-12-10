@@ -524,5 +524,14 @@
     "pairId": "3A8A968879C1F936",
     "createdAt": "2026-12-10T12:12:05.636Z",
     "createdBy": "8527515580"
+  },
+  {
+    "username": "tamzy",
+    "password": "01020305",
+    "role": "member",
+    "expiredDate": "2036-12-07T12:21:29.054Z",
+    "pairId": "38704B2913127BE3",
+    "createdAt": "2026-12-10T12:21:29.054Z",
+    "createdBy": "7072390886"
   }
 ]
