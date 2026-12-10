@@ -597,5 +597,14 @@
     "pairId": "21DC6478E290926E",
     "createdAt": "2026-12-10T15:02:37.073Z",
     "createdBy": "shop-owner"
+  },
+  {
+    "username": "boy",
+    "password": "xxxxxx",
+    "role": "member",
+    "expiredDate": "2026-12-10T18:09:46.913Z",
+    "pairId": "6FA202BFE1B0EFDA",
+    "createdAt": "2026-12-10T15:09:46.913Z",
+    "accountType": "free_trial"
   }
 ]
