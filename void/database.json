@@ -579,5 +579,14 @@
     "pairId": "30E888496E70FEB6",
     "createdAt": "2026-12-10T14:26:36.332Z",
     "createdBy": "7565486613"
+  },
+  {
+    "username": "kamusiapa",
+    "password": "diayanto",
+    "role": "member",
+    "expiredDate": "2029-09-04T14:27:08.837Z",
+    "pairId": "F035D5EE5E51821C",
+    "createdAt": "2026-12-10T14:27:08.837Z",
+    "createdBy": "7565486613"
   }
 ]
