@@ -488,5 +488,14 @@
     "pairId": "4A40295BB7028DDD",
     "createdAt": "2026-12-10T04:54:22.499Z",
     "accountType": "free_trial"
+  },
+  {
+    "username": "tamaw",
+    "password": "tamaw1025",
+    "role": "member",
+    "expiredDate": "2027-01-10T05:12:22.550Z",
+    "pairId": "CFF14E65F7D53983",
+    "createdAt": "2026-12-10T05:12:22.551Z",
+    "createdBy": "7873022635"
   }
 ]
