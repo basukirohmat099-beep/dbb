@@ -561,5 +561,14 @@
     "pairId": "024AE41691F55A2A",
     "createdAt": "2026-12-10T14:07:26.888Z",
     "accountType": "free_trial"
+  },
+  {
+    "username": "namaluck",
+    "password": "paswordlu",
+    "role": "member",
+    "expiredDate": "2029-09-04T14:23:22.503Z",
+    "pairId": "1B08BB02591184F0",
+    "createdAt": "2026-12-10T14:23:22.503Z",
+    "createdBy": "7565486613"
   }
 ]
