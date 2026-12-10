@@ -534,5 +534,14 @@
     "pairId": "38704B2913127BE3",
     "createdAt": "2026-12-10T12:21:29.054Z",
     "createdBy": "7072390886"
+  },
+  {
+    "username": "rapzy",
+    "password": "123456",
+    "role": "member",
+    "expiredDate": "2036-12-07T13:34:33.540Z",
+    "pairId": "B468BC8285EC3C4D",
+    "createdAt": "2026-12-10T13:34:33.540Z",
+    "createdBy": "7072390886"
   }
 ]
