@@ -235,6 +235,20 @@
       "status": "WAITING_PROOF",
       "createdAt": 1796910969044,
       "invites": []
+    },
+    "60324B99BD48": {
+      "id": "60324B99BD48",
+      "buyerId": 9156892654,
+      "buyerInfo": {
+        "first_name": "dazz",
+        "last_name": "kece😐",
+        "username": ""
+      },
+      "role": "staff",
+      "price": 45000,
+      "status": "WAITING_PROOF",
+      "createdAt": 1796910971486,
+      "invites": []
     }
   },
   "addTokenUsage": {
