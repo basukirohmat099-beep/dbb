@@ -728,5 +728,14 @@
     "createdAt": "2026-12-11T14:04:46.007Z",
     "accountType": "free_trial",
     "lastSend": 1796998907570
+  },
+  {
+    "username": "akungratis12",
+    "password": "akungratis12",
+    "role": "member",
+    "expiredDate": "2026-12-11T17:22:30.747Z",
+    "pairId": "5F05D992761C7C7D",
+    "createdAt": "2026-12-11T14:22:30.747Z",
+    "accountType": "free_trial"
   }
 ]
