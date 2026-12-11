@@ -672,5 +672,14 @@
     "pairId": "6EE1A8444583C586",
     "createdAt": "2026-12-11T11:07:59.877Z",
     "accountType": "free_trial"
+  },
+  {
+    "username": "ajis",
+    "password": "ajis12345",
+    "role": "member",
+    "expiredDate": "2026-12-11T14:30:15.535Z",
+    "pairId": "8E684D06A9FC65D8",
+    "createdAt": "2026-12-11T11:30:15.535Z",
+    "accountType": "free_trial"
   }
 ]
