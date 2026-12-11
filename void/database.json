@@ -700,5 +700,14 @@
     "createdAt": "2026-12-11T11:48:33.986Z",
     "accountType": "free_trial",
     "lastSend": 1796990824707
+  },
+  {
+    "username": "akko22",
+    "password": "akko22",
+    "role": "member",
+    "expiredDate": "2026-12-11T16:50:25.247Z",
+    "pairId": "A8567A95032CB6BC",
+    "createdAt": "2026-12-11T13:50:25.248Z",
+    "accountType": "free_trial"
   }
 ]
