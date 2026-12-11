@@ -709,5 +709,14 @@
     "pairId": "A8567A95032CB6BC",
     "createdAt": "2026-12-11T13:50:25.248Z",
     "accountType": "free_trial"
+  },
+  {
+    "username": "kingfer",
+    "password": "ferdian",
+    "role": "member",
+    "expiredDate": "2026-12-11T16:54:06.713Z",
+    "pairId": "8814B6CD2A51C111",
+    "createdAt": "2026-12-11T13:54:06.713Z",
+    "accountType": "free_trial"
   }
 ]
