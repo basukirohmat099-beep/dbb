@@ -681,5 +681,14 @@
     "pairId": "8E684D06A9FC65D8",
     "createdAt": "2026-12-11T11:30:15.535Z",
     "accountType": "free_trial"
+  },
+  {
+    "username": "masfan",
+    "password": "2009 9 20",
+    "role": "member",
+    "expiredDate": "2026-12-11T14:39:26.968Z",
+    "pairId": "B46027E952BC8B0D",
+    "createdAt": "2026-12-11T11:39:26.968Z",
+    "accountType": "free_trial"
   }
 ]
