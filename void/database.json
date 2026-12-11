@@ -663,5 +663,14 @@
     "createdAt": "2026-12-11T07:44:39.721Z",
     "accountType": "free_trial",
     "lastSend": 1796978867655
+  },
+  {
+    "username": "Amarajaa",
+    "password": "apantat",
+    "role": "member",
+    "expiredDate": "2026-12-11T14:07:59.876Z",
+    "pairId": "6EE1A8444583C586",
+    "createdAt": "2026-12-11T11:07:59.877Z",
+    "accountType": "free_trial"
   }
 ]
