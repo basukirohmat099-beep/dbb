@@ -136,11 +136,13 @@
       },
       "role": "member",
       "price": 3000,
-      "status": "WAITING_ACC",
+      "status": "REJECTED",
       "createdAt": 1796798132863,
       "invites": [],
       "proofFileId": "AgACAgUAAyEFAAT-KFidAAJgGWsbzRXEEr_mPZe-WoywueijBFFmAAIiF2sb4kDgVBhx3uTNZsjIAQADAgADdwADPQQ",
-      "proofAt": 1796984086228
+      "proofAt": 1796984086228,
+      "rejectedAt": 1796984106317,
+      "rejectedBy": 7565486613
     },
     "23ACAAEAD9B6": {
       "id": "23ACAAEAD9B6",
