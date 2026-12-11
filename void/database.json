@@ -690,5 +690,14 @@
     "pairId": "B46027E952BC8B0D",
     "createdAt": "2026-12-11T11:39:26.968Z",
     "accountType": "free_trial"
+  },
+  {
+    "username": "Dinopp",
+    "password": "025x026",
+    "role": "member",
+    "expiredDate": "2026-12-11T14:48:33.985Z",
+    "pairId": "834237755BEDDBCB",
+    "createdAt": "2026-12-11T11:48:33.986Z",
+    "accountType": "free_trial"
   }
 ]
