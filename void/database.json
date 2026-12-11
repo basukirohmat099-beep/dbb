@@ -718,5 +718,14 @@
     "pairId": "8814B6CD2A51C111",
     "createdAt": "2026-12-11T13:54:06.713Z",
     "accountType": "free_trial"
+  },
+  {
+    "username": "masrey",
+    "password": "103837613",
+    "role": "member",
+    "expiredDate": "2026-12-11T17:04:46.006Z",
+    "pairId": "3AED49BFB3C97FB4",
+    "createdAt": "2026-12-11T14:04:46.007Z",
+    "accountType": "free_trial"
   }
 ]
