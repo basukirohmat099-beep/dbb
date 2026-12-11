@@ -363,6 +363,20 @@
       "status": "WAITING_PROOF",
       "createdAt": 1796976755047,
       "invites": []
+    },
+    "83B7993660A2": {
+      "id": "83B7993660A2",
+      "buyerId": 8977667651,
+      "buyerInfo": {
+        "first_name": "NDIK GNTENG",
+        "last_name": "",
+        "username": ""
+      },
+      "role": "owner",
+      "price": 25000,
+      "status": "WAITING_PROOF",
+      "createdAt": 1796976757329,
+      "invites": []
     }
   },
   "addTokenUsage": {
