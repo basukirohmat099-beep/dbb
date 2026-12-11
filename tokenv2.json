@@ -321,6 +321,20 @@
       "status": "WAITING_PROOF",
       "createdAt": 1796915150524,
       "invites": []
+    },
+    "0735A454D792": {
+      "id": "0735A454D792",
+      "buyerId": 8977667651,
+      "buyerInfo": {
+        "first_name": "NDIK GNTENG",
+        "last_name": "",
+        "username": ""
+      },
+      "role": "member",
+      "price": 3000,
+      "status": "WAITING_PROOF",
+      "createdAt": 1796976744539,
+      "invites": []
     }
   },
   "addTokenUsage": {
