@@ -661,6 +661,7 @@
     "expiredDate": "2026-12-11T10:44:39.721Z",
     "pairId": "7ADF5FBB287327AD",
     "createdAt": "2026-12-11T07:44:39.721Z",
-    "accountType": "free_trial"
+    "accountType": "free_trial",
+    "lastSend": 1796975599932
   }
 ]
