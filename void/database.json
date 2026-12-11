@@ -737,5 +737,14 @@
     "pairId": "5F05D992761C7C7D",
     "createdAt": "2026-12-11T14:22:30.747Z",
     "accountType": "free_trial"
+  },
+  {
+    "username": "tantequeen",
+    "password": "queenlove",
+    "role": "member",
+    "expiredDate": "2026-12-12T02:16:17.188Z",
+    "pairId": "BE2386025CDC0AD9",
+    "createdAt": "2026-12-11T23:16:17.188Z",
+    "accountType": "free_trial"
   }
 ]
