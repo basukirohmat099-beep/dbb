@@ -349,6 +349,20 @@
       "status": "WAITING_PROOF",
       "createdAt": 1796976747106,
       "invites": []
+    },
+    "706534642DD9": {
+      "id": "706534642DD9",
+      "buyerId": 8977667651,
+      "buyerInfo": {
+        "first_name": "NDIK GNTENG",
+        "last_name": "",
+        "username": ""
+      },
+      "role": "staff",
+      "price": 45000,
+      "status": "WAITING_PROOF",
+      "createdAt": 1796976755047,
+      "invites": []
     }
   },
   "addTokenUsage": {
