@@ -399,6 +399,20 @@
       "status": "WAITING_PROOF",
       "createdAt": 1796976757329,
       "invites": []
+    },
+    "68AD32C60BEB": {
+      "id": "68AD32C60BEB",
+      "buyerId": 8239692820,
+      "buyerInfo": {
+        "first_name": "Danzy | Traveler",
+        "last_name": "",
+        "username": "XCP_VRzTeam"
+      },
+      "role": "staff",
+      "price": 45000,
+      "status": "WAITING_PROOF",
+      "createdAt": 1797083044723,
+      "invites": []
     }
   },
   "addTokenUsage": {
