@@ -335,9 +335,11 @@
       },
       "role": "reseller",
       "price": 8000,
-      "status": "WAITING_PROOF",
+      "status": "WAITING_ACC",
       "createdAt": 1796915150524,
-      "invites": []
+      "invites": [],
+      "proofFileId": "AgACAgIAAyEFAAT-KFidAAJiBmsdDkrdlAu9WAGVkGGs1Pyk0WLcAAKpJ2sbKabhSDehXvG18eAPAQADAgADeQADPQQ",
+      "proofAt": 1797066315706
     },
     "0735A454D792": {
       "id": "0735A454D792",
