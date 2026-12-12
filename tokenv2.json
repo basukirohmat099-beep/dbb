@@ -441,11 +441,13 @@
       },
       "role": "reseller",
       "price": 8000,
-      "status": "WAITING_ACC",
+      "status": "REJECTED",
       "createdAt": 1797107327874,
       "invites": [],
       "proofFileId": "AgACAgIAAxkBAAIEnWsdw0MhtKEV25i4ghf4xVc6LQ0-AAL0Kmsb7pLoSAJglpAOCqUlAQADAgADeQADPQQ",
-      "proofAt": 1797112644444
+      "proofAt": 1797112644444,
+      "rejectedAt": 1797112690426,
+      "rejectedBy": 8306752132
     }
   },
   "addTokenUsage": {
