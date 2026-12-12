@@ -476,6 +476,20 @@
       "status": "WAITING_PROOF",
       "createdAt": 1797117695394,
       "invites": []
+    },
+    "9CFD89ABF2AB": {
+      "id": "9CFD89ABF2AB",
+      "buyerId": 9109925545,
+      "buyerInfo": {
+        "first_name": "RAFZX |",
+        "last_name": "OFFICIAL",
+        "username": "rafzxsukabug"
+      },
+      "role": "reseller",
+      "price": 8000,
+      "status": "WAITING_PROOF",
+      "createdAt": 1797117697768,
+      "invites": []
     }
   },
   "addTokenUsage": {
