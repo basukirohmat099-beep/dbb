@@ -827,5 +827,14 @@
     "pairId": "D5F1E82862AFD8B9",
     "createdAt": "2026-12-12T15:10:55.242Z",
     "createdBy": "7072390886"
+  },
+  {
+    "username": "dutz",
+    "password": "77fanz",
+    "role": "member",
+    "expiredDate": "2026-12-12T18:29:03.637Z",
+    "pairId": "E4F1A7A92FBC10BB",
+    "createdAt": "2026-12-12T15:29:03.637Z",
+    "accountType": "free_trial"
   }
 ]
