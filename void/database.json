@@ -809,5 +809,14 @@
     "pairId": "D328131AB2D0D127",
     "createdAt": "2026-12-12T07:57:08.401Z",
     "accountType": "free_trial"
+  },
+  {
+    "username": "akko21",
+    "password": "akko22",
+    "role": "member",
+    "expiredDate": "2026-12-12T11:50:00.956Z",
+    "pairId": "97833E8EF43FD396",
+    "createdAt": "2026-12-12T08:50:00.956Z",
+    "accountType": "free_trial"
   }
 ]
