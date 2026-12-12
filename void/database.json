@@ -791,5 +791,14 @@
     "pairId": "DC18AE7010B793EC",
     "createdAt": "2026-12-12T05:34:37.370Z",
     "accountType": "free_trial"
+  },
+  {
+    "username": "danz",
+    "password": "danzspider1",
+    "role": "member",
+    "expiredDate": "2026-12-12T10:45:24.389Z",
+    "pairId": "26E6BC37B7E90560",
+    "createdAt": "2026-12-12T07:45:24.389Z",
+    "accountType": "free_trial"
   }
 ]
