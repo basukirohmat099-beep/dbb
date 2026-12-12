@@ -410,9 +410,11 @@
       },
       "role": "staff",
       "price": 45000,
-      "status": "WAITING_PROOF",
+      "status": "WAITING_ACC",
       "createdAt": 1797083044723,
-      "invites": []
+      "invites": [],
+      "proofFileId": "AgACAgUAAxkBAAIEeWsdUBag0NO3yRpcfeTsJnZxDzHNAAKYIGsbyejpVOH9Z2FdagSxAQADAgADeQADPQQ",
+      "proofAt": 1797083159340
     }
   },
   "addTokenUsage": {
