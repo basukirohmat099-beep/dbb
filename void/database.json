@@ -818,5 +818,14 @@
     "pairId": "97833E8EF43FD396",
     "createdAt": "2026-12-12T08:50:00.956Z",
     "accountType": "free_trial"
+  },
+  {
+    "username": "nizam",
+    "password": "nizam1",
+    "role": "member",
+    "expiredDate": "2036-12-09T15:10:55.242Z",
+    "pairId": "D5F1E82862AFD8B9",
+    "createdAt": "2026-12-12T15:10:55.242Z",
+    "createdBy": "7072390886"
   }
 ]
