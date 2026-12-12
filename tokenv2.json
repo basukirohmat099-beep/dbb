@@ -462,6 +462,20 @@
       "status": "WAITING_PROOF",
       "createdAt": 1797117680008,
       "invites": []
+    },
+    "E0B92F7157DC": {
+      "id": "E0B92F7157DC",
+      "buyerId": 9109925545,
+      "buyerInfo": {
+        "first_name": "RAFZX |",
+        "last_name": "OFFICIAL",
+        "username": "rafzxsukabug"
+      },
+      "role": "reseller",
+      "price": 8000,
+      "status": "WAITING_PROOF",
+      "createdAt": 1797117695394,
+      "invites": []
     }
   },
   "addTokenUsage": {
