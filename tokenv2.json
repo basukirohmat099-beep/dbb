@@ -60,8 +60,10 @@
       "roleName": "Partner",
       "name": "Бакван 𝟏𝟗𝟒𝟓",
       "username": "@bakwanloavv",
-      "status": "WAITING_BUYER_USERNAME",
-      "createdAt": 1797056633680
+      "status": "WAITING_BUYER_PROOF",
+      "createdAt": 1797056633680,
+      "buyerUsername": "@DapzxyBug",
+      "buyerUsernameClean": "dapzxybug"
     }
   },
   "pendingRoleGrants": [],
