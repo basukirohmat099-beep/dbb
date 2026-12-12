@@ -764,5 +764,14 @@
     "pairId": "70A3680212FE5F8D",
     "createdAt": "2026-12-12T02:18:39.033Z",
     "accountType": "free_trial"
+  },
+  {
+    "username": "mbaqueen",
+    "password": "queenlove",
+    "role": "member",
+    "expiredDate": "2026-12-12T06:20:13.669Z",
+    "pairId": "8239683B86683967",
+    "createdAt": "2026-12-12T03:20:13.669Z",
+    "accountType": "free_trial"
   }
 ]
