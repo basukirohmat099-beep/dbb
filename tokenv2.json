@@ -448,6 +448,20 @@
       "proofAt": 1797112644444,
       "rejectedAt": 1797112690426,
       "rejectedBy": 8306752132
+    },
+    "52C3B7AEA9F1": {
+      "id": "52C3B7AEA9F1",
+      "buyerId": 9109925545,
+      "buyerInfo": {
+        "first_name": "RAFZX |",
+        "last_name": "OFFICIAL",
+        "username": "rafzxsukabug"
+      },
+      "role": "member",
+      "price": 3000,
+      "status": "WAITING_PROOF",
+      "createdAt": 1797117680008,
+      "invites": []
     }
   },
   "addTokenUsage": {
