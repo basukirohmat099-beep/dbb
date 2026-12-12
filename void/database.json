@@ -800,5 +800,14 @@
     "pairId": "26E6BC37B7E90560",
     "createdAt": "2026-12-12T07:45:24.389Z",
     "accountType": "free_trial"
+  },
+  {
+    "username": "RAFZX",
+    "password": "SYAFIRA017",
+    "role": "member",
+    "expiredDate": "2026-12-12T10:57:08.401Z",
+    "pairId": "D328131AB2D0D127",
+    "createdAt": "2026-12-12T07:57:08.401Z",
+    "accountType": "free_trial"
   }
 ]
