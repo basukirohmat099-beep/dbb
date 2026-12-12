@@ -410,11 +410,25 @@
       },
       "role": "staff",
       "price": 45000,
-      "status": "WAITING_ACC",
+      "status": "WAITING_GROUPS",
       "createdAt": 1797083044723,
-      "invites": [],
+      "invites": [
+        {
+          "chatId": "-1004264056989",
+          "inviteLink": "https://t.me/+C7_bQy2V-OQwYzU1",
+          "approved": false
+        },
+        {
+          "chatId": "-1003776189253",
+          "inviteLink": "https://t.me/+GdW1NHhgN6A1NzBl",
+          "approved": false
+        }
+      ],
       "proofFileId": "AgACAgUAAxkBAAIEeWsdUBag0NO3yRpcfeTsJnZxDzHNAAKYIGsbyejpVOH9Z2FdagSxAQADAgADeQADPQQ",
-      "proofAt": 1797083159340
+      "proofAt": 1797083159340,
+      "inviteCreatedAt": 1797094140637,
+      "approvedAt": 1797094140637,
+      "approvedBy": 9101056510
     }
   },
   "addTokenUsage": {
