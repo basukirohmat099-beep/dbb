@@ -444,20 +444,6 @@
       "status": "WAITING_PROOF",
       "createdAt": 1797107327874,
       "invites": []
-    },
-    "36FE47F4D0C5": {
-      "id": "36FE47F4D0C5",
-      "buyerId": 9283058539,
-      "buyerInfo": {
-        "first_name": "Jelvin",
-        "last_name": "Kelvin",
-        "username": ""
-      },
-      "role": "reseller",
-      "price": 8000,
-      "status": "WAITING_PROOF",
-      "createdAt": 1797107329933,
-      "invites": []
     }
   },
   "addTokenUsage": {
