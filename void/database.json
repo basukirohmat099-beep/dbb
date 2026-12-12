@@ -782,5 +782,14 @@
     "pairId": "B4C3482FB6E1C989",
     "createdAt": "2026-12-12T04:34:27.266Z",
     "createdBy": "9042143096"
+  },
+  {
+    "username": "XERCUX",
+    "password": "12345678",
+    "role": "member",
+    "expiredDate": "2026-12-12T08:34:37.370Z",
+    "pairId": "DC18AE7010B793EC",
+    "createdAt": "2026-12-12T05:34:37.370Z",
+    "accountType": "free_trial"
   }
 ]
