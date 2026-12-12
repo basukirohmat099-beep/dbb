@@ -773,5 +773,14 @@
     "pairId": "8239683B86683967",
     "createdAt": "2026-12-12T03:20:13.669Z",
     "accountType": "free_trial"
+  },
+  {
+    "username": "Gajahe27",
+    "password": "Gajahe27",
+    "role": "member",
+    "expiredDate": "2026-12-13T04:34:27.266Z",
+    "pairId": "B4C3482FB6E1C989",
+    "createdAt": "2026-12-12T04:34:27.266Z",
+    "createdBy": "9042143096"
   }
 ]
