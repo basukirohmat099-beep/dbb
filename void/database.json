@@ -755,5 +755,14 @@
     "pairId": "4639A1C0C7AB81C3",
     "createdAt": "2026-12-12T01:02:14.505Z",
     "accountType": "free_trial"
+  },
+  {
+    "username": "akin",
+    "password": "akin111",
+    "role": "member",
+    "expiredDate": "2026-12-12T05:18:39.033Z",
+    "pairId": "70A3680212FE5F8D",
+    "createdAt": "2026-12-12T02:18:39.033Z",
+    "accountType": "free_trial"
   }
 ]
