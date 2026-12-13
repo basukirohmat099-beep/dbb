@@ -509,6 +509,20 @@
       "status": "WAITING_PROOF",
       "createdAt": 1797149064448,
       "invites": []
+    },
+    "C2C63A101339": {
+      "id": "C2C63A101339",
+      "buyerId": 9109925545,
+      "buyerInfo": {
+        "first_name": "RAFZX |",
+        "last_name": "OFFICIAL",
+        "username": "rafzxsukabug"
+      },
+      "role": "admin",
+      "price": 20000,
+      "status": "WAITING_PROOF",
+      "createdAt": 1797149072595,
+      "invites": []
     }
   },
   "addTokenUsage": {
