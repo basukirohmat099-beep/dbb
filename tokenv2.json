@@ -481,20 +481,6 @@
       "status": "WAITING_PROOF",
       "createdAt": 1797117697768,
       "invites": []
-    },
-    "556304D24BC1": {
-      "id": "556304D24BC1",
-      "buyerId": 8707471232,
-      "buyerInfo": {
-        "first_name": "Ryzo",
-        "last_name": "Str²",
-        "username": "Ryzostr"
-      },
-      "role": "member",
-      "price": 3000,
-      "status": "WAITING_PROOF",
-      "createdAt": 1797122168119,
-      "invites": []
     }
   },
   "addTokenUsage": {
