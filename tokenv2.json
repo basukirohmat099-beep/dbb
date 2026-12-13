@@ -423,7 +423,8 @@
         {
           "chatId": "-1003776189253",
           "inviteLink": "https://t.me/+GdW1NHhgN6A1NzBl",
-          "approved": false
+          "approved": true,
+          "approvedAt": 1797121015033
         }
       ],
       "proofFileId": "AgACAgUAAxkBAAIEeWsdUBag0NO3yRpcfeTsJnZxDzHNAAKYIGsbyejpVOH9Z2FdagSxAQADAgADeQADPQQ",
