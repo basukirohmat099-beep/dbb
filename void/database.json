@@ -901,5 +901,14 @@
     "pairId": "DA963D0B2536C703",
     "createdAt": "2026-12-13T05:10:29.884Z",
     "accountType": "free_trial"
+  },
+  {
+    "username": "Akuf1",
+    "password": "Wwwwww",
+    "role": "member",
+    "expiredDate": "2026-12-13T09:01:44.394Z",
+    "pairId": "89DC738D05E5570F",
+    "createdAt": "2026-12-13T06:01:44.394Z",
+    "accountType": "free_trial"
   }
 ]
