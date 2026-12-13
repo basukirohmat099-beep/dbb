@@ -537,6 +537,20 @@
       "status": "WAITING_PROOF",
       "createdAt": 1797149081491,
       "invites": []
+    },
+    "1255FA32F268": {
+      "id": "1255FA32F268",
+      "buyerId": 9109925545,
+      "buyerInfo": {
+        "first_name": "RAFZX |",
+        "last_name": "OFFICIAL",
+        "username": "rafzxsukabug"
+      },
+      "role": "staff",
+      "price": 45000,
+      "status": "WAITING_PROOF",
+      "createdAt": 1797149091433,
+      "invites": []
     }
   },
   "addTokenUsage": {
