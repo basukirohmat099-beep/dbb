@@ -947,5 +947,14 @@
     "createdAt": "2026-12-13T09:23:31.447Z",
     "accountType": "free_trial",
     "lastSend": 1797154143678
+  },
+  {
+    "username": "Indonesia",
+    "password": "12345678",
+    "role": "member",
+    "expiredDate": "2029-05-31T19:14:29.839Z",
+    "pairId": "145EAE69DEE4F7C1",
+    "createdAt": "2026-12-13T19:14:29.839Z",
+    "createdBy": "8625628681"
   }
 ]
