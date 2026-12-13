@@ -481,6 +481,20 @@
       "status": "WAITING_PROOF",
       "createdAt": 1797117697768,
       "invites": []
+    },
+    "BAB4F839840A": {
+      "id": "BAB4F839840A",
+      "buyerId": 8707471232,
+      "buyerInfo": {
+        "first_name": "Ryzo",
+        "last_name": "Str²",
+        "username": "Ryzostr"
+      },
+      "role": "partner",
+      "price": 15000,
+      "status": "WAITING_PROOF",
+      "createdAt": 1797122141355,
+      "invites": []
     }
   },
   "addTokenUsage": {
