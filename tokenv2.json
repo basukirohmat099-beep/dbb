@@ -551,6 +551,20 @@
       "status": "WAITING_PROOF",
       "createdAt": 1797149091433,
       "invites": []
+    },
+    "FA94A325C715": {
+      "id": "FA94A325C715",
+      "buyerId": 9109925545,
+      "buyerInfo": {
+        "first_name": "RAFZX |",
+        "last_name": "OFFICIAL",
+        "username": "rafzxsukabug"
+      },
+      "role": "owner",
+      "price": 25000,
+      "status": "WAITING_PROOF",
+      "createdAt": 1797149108709,
+      "invites": []
     }
   },
   "addTokenUsage": {
