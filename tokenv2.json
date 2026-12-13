@@ -565,6 +565,20 @@
       "status": "WAITING_PROOF",
       "createdAt": 1797149108709,
       "invites": []
+    },
+    "1362C87B3FE6": {
+      "id": "1362C87B3FE6",
+      "buyerId": 8625628681,
+      "buyerInfo": {
+        "first_name": "kepo",
+        "last_name": "",
+        "username": "infonewokk"
+      },
+      "role": "member",
+      "price": 3000,
+      "status": "WAITING_PROOF",
+      "createdAt": 1797189188023,
+      "invites": []
     }
   },
   "addTokenUsage": {
