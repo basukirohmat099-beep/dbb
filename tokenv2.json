@@ -481,20 +481,6 @@
       "status": "WAITING_PROOF",
       "createdAt": 1797117697768,
       "invites": []
-    },
-    "6E1265D38735": {
-      "id": "6E1265D38735",
-      "buyerId": 8707471232,
-      "buyerInfo": {
-        "first_name": "Ryzo",
-        "last_name": "Str²",
-        "username": "Ryzostr"
-      },
-      "role": "reseller",
-      "price": 8000,
-      "status": "WAITING_PROOF",
-      "createdAt": 1797122157688,
-      "invites": []
     }
   },
   "addTokenUsage": {
