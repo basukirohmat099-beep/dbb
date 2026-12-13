@@ -872,5 +872,14 @@
     "pairId": "4A5F8CB45FFF5C1A",
     "createdAt": "2026-12-12T23:46:28.354Z",
     "createdBy": "8791405055"
+  },
+  {
+    "username": "uud7",
+    "password": "danz77",
+    "role": "member",
+    "expiredDate": "2026-12-13T03:21:03.811Z",
+    "pairId": "CE29FA41A371D4F6",
+    "createdAt": "2026-12-13T00:21:03.811Z",
+    "accountType": "free_trial"
   }
 ]
