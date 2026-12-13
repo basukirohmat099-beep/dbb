@@ -910,5 +910,14 @@
     "pairId": "89DC738D05E5570F",
     "createdAt": "2026-12-13T06:01:44.394Z",
     "accountType": "free_trial"
+  },
+  {
+    "username": "jix",
+    "password": "1111111",
+    "role": "member",
+    "expiredDate": "2036-12-10T06:14:14.801Z",
+    "pairId": "202A6C25A93DF6C8",
+    "createdAt": "2026-12-13T06:14:14.802Z",
+    "createdBy": "7557608732"
   }
 ]
