@@ -523,6 +523,20 @@
       "status": "WAITING_PROOF",
       "createdAt": 1797149072595,
       "invites": []
+    },
+    "1141674290C4": {
+      "id": "1141674290C4",
+      "buyerId": 9109925545,
+      "buyerInfo": {
+        "first_name": "RAFZX |",
+        "last_name": "OFFICIAL",
+        "username": "rafzxsukabug"
+      },
+      "role": "moderator",
+      "price": 30000,
+      "status": "WAITING_PROOF",
+      "createdAt": 1797149081491,
+      "invites": []
     }
   },
   "addTokenUsage": {
