@@ -956,5 +956,14 @@
     "pairId": "145EAE69DEE4F7C1",
     "createdAt": "2026-12-13T19:14:29.839Z",
     "createdBy": "8625628681"
+  },
+  {
+    "username": "Dugongajeh",
+    "password": "putra1234",
+    "role": "member",
+    "expiredDate": "2026-12-14T00:24:38.236Z",
+    "pairId": "448649F9DD36F88F",
+    "createdAt": "2026-12-13T21:24:38.236Z",
+    "accountType": "free_trial"
   }
 ]
