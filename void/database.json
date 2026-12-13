@@ -937,5 +937,14 @@
     "pairId": "465D81DF925E087F",
     "createdAt": "2026-12-13T06:24:30.962Z",
     "accountType": "free_trial"
+  },
+  {
+    "username": "akko212",
+    "password": "akko212",
+    "role": "member",
+    "expiredDate": "2026-12-13T12:23:31.447Z",
+    "pairId": "9B4AA8F0D49B6A5E",
+    "createdAt": "2026-12-13T09:23:31.447Z",
+    "accountType": "free_trial"
   }
 ]
