@@ -965,5 +965,14 @@
     "pairId": "448649F9DD36F88F",
     "createdAt": "2026-12-13T21:24:38.236Z",
     "accountType": "free_trial"
+  },
+  {
+    "username": "putraajeh22",
+    "password": "12345678",
+    "role": "member",
+    "expiredDate": "2026-12-14T00:26:23.432Z",
+    "pairId": "2958CF9098DB91F0",
+    "createdAt": "2026-12-13T21:26:23.432Z",
+    "accountType": "free_trial"
   }
 ]
