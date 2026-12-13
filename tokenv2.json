@@ -481,6 +481,20 @@
       "status": "WAITING_PROOF",
       "createdAt": 1797117697768,
       "invites": []
+    },
+    "AC58B00DC409": {
+      "id": "AC58B00DC409",
+      "buyerId": 8706087964,
+      "buyerInfo": {
+        "first_name": "𓂀𝙅𝘼𝙍𝙕𝙕¡〆 ˗ˋˏ♡ˎˊ˗ ™",
+        "last_name": "",
+        "username": "JarzNotDev"
+      },
+      "role": "staff",
+      "price": 45000,
+      "status": "WAITING_PROOF",
+      "createdAt": 1797132353738,
+      "invites": []
     }
   },
   "addTokenUsage": {
