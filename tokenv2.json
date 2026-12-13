@@ -57,20 +57,7 @@
     "9286079588:AAExEFv90fsAK5IDV_Zlchtn0FW35KYQpwU",
     "9009511757:AAEG22hOFDuHTEY0d6hb9AxNOKKcKooH6Mg"
   ],
-  "pendingSetoran": {
-    "1404380948": {
-      "role": "partner",
-      "roleName": "Partner",
-      "name": "Бакван 𝟏𝟗𝟒𝟓",
-      "username": "@bakwanloavv",
-      "status": "WAITING_ACC",
-      "createdAt": 1797056633680,
-      "buyerUsername": "@DapzxyBug",
-      "buyerUsernameClean": "dapzxybug",
-      "buktiBuyerFileId": "AgACAgUAAyEFAAThFBNFAAIGImsd5EiUvNIO8gT1_xAf7fgvH4WSAAKbFGsb3ljxVOAbuxltmNH-AQADAgADdwADPQQ",
-      "buktiTransferFileId": "AgACAgUAAyEFAAThFBNFAAIGKGsd5Oho7xthzBcitfVSoPwLTnopAAKcFGsb3ljxVIl-hrWHIawcAQADAgADdwADPQQ"
-    }
-  },
+  "pendingSetoran": {},
   "pendingRoleGrants": [],
   "pendingAccessPurchases": {
     "360DB91038A4": {
