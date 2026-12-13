@@ -565,20 +565,6 @@
       "status": "WAITING_PROOF",
       "createdAt": 1797149108709,
       "invites": []
-    },
-    "A1C8689DDFE9": {
-      "id": "A1C8689DDFE9",
-      "buyerId": 8625628681,
-      "buyerInfo": {
-        "first_name": "kepo",
-        "last_name": "",
-        "username": "infonewokk"
-      },
-      "role": "staff",
-      "price": 45000,
-      "status": "WAITING_PROOF",
-      "createdAt": 1797189199829,
-      "invites": []
     }
   },
   "addTokenUsage": {
