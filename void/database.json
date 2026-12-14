@@ -1054,5 +1054,14 @@
     "pairId": "1FCC231AFD6E7F0C",
     "createdAt": "2026-12-14T12:04:44.411Z",
     "createdBy": "7004920929"
+  },
+  {
+    "username": "dutzzy",
+    "password": "u111111",
+    "role": "member",
+    "expiredDate": "2026-12-14T15:20:21.607Z",
+    "pairId": "C5E48EA874F7C706",
+    "createdAt": "2026-12-14T12:20:21.607Z",
+    "accountType": "free_trial"
   }
 ]
