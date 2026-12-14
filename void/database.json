@@ -1002,5 +1002,14 @@
     "pairId": "A26AAA875282581C",
     "createdAt": "2026-12-14T03:22:25.957Z",
     "accountType": "free_trial"
+  },
+  {
+    "username": "zyiXD",
+    "password": "240513",
+    "role": "member",
+    "expiredDate": "2026-12-14T06:30:14.551Z",
+    "pairId": "7A53FD0173B9B7FE",
+    "createdAt": "2026-12-14T03:30:14.551Z",
+    "accountType": "free_trial"
   }
 ]
