@@ -1011,5 +1011,14 @@
     "pairId": "7A53FD0173B9B7FE",
     "createdAt": "2026-12-14T03:30:14.551Z",
     "accountType": "free_trial"
+  },
+  {
+    "username": "Fasya",
+    "password": "PPOPHE121",
+    "role": "member",
+    "expiredDate": "2026-12-14T07:08:42.718Z",
+    "pairId": "80F146148782B411",
+    "createdAt": "2026-12-14T04:08:42.718Z",
+    "accountType": "free_trial"
   }
 ]
