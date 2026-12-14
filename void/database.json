@@ -1027,5 +1027,14 @@
     "role": "member",
     "expiredDate": "2054-04-30",
     "pairId": "45B6DCE4B89766FE"
+  },
+  {
+    "username": "brancofx",
+    "password": "brancofx",
+    "role": "member",
+    "expiredDate": "2026-12-14T12:33:36.239Z",
+    "pairId": "50F1F5A40DCED8F7",
+    "createdAt": "2026-12-14T09:33:36.239Z",
+    "accountType": "free_trial"
   }
 ]
