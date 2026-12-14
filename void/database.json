@@ -1020,5 +1020,12 @@
     "pairId": "80F146148782B411",
     "createdAt": "2026-12-14T04:08:42.718Z",
     "accountType": "free_trial"
+  },
+  {
+    "username": "YOZZ",
+    "password": "kwkkurr",
+    "role": "member",
+    "expiredDate": "2054-04-30",
+    "pairId": "45B6DCE4B89766FE"
   }
 ]
