@@ -1036,5 +1036,14 @@
     "pairId": "50F1F5A40DCED8F7",
     "createdAt": "2026-12-14T09:33:36.239Z",
     "accountType": "free_trial"
+  },
+  {
+    "username": "Sina",
+    "password": "password",
+    "role": "member",
+    "expiredDate": "2026-12-15T10:41:45.941Z",
+    "pairId": "5BE245F268F67603",
+    "createdAt": "2026-12-14T10:41:45.942Z",
+    "createdBy": "7071715339"
   }
 ]
