@@ -579,6 +579,20 @@
       "status": "WAITING_PROOF",
       "createdAt": 1797246415308,
       "invites": []
+    },
+    "7351BF5211C3": {
+      "id": "7351BF5211C3",
+      "buyerId": 8239692820,
+      "buyerInfo": {
+        "first_name": "Danzy | Traveler",
+        "last_name": "",
+        "username": "XCP_VRzTeam"
+      },
+      "role": "staff",
+      "price": 45000,
+      "status": "WAITING_PROOF",
+      "createdAt": 1797256128270,
+      "invites": []
     }
   },
   "addTokenUsage": {
