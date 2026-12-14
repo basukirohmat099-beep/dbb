@@ -1063,5 +1063,14 @@
     "pairId": "C5E48EA874F7C706",
     "createdAt": "2026-12-14T12:20:21.607Z",
     "accountType": "free_trial"
+  },
+  {
+    "username": "maasray",
+    "password": "2009 9 20",
+    "role": "member",
+    "expiredDate": "2026-12-14T16:01:17.971Z",
+    "pairId": "228FE32E53976099",
+    "createdAt": "2026-12-14T13:01:17.971Z",
+    "accountType": "free_trial"
   }
 ]
