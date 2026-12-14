@@ -993,5 +993,14 @@
     "pairId": "067FF0DE67FA5E3F",
     "createdAt": "2026-12-14T03:14:56.802Z",
     "accountType": "free_trial"
+  },
+  {
+    "username": "void",
+    "password": "invictus",
+    "role": "member",
+    "expiredDate": "2026-12-14T06:22:25.957Z",
+    "pairId": "A26AAA875282581C",
+    "createdAt": "2026-12-14T03:22:25.957Z",
+    "accountType": "free_trial"
   }
 ]
