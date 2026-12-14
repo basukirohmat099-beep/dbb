@@ -984,5 +984,14 @@
     "pairId": "22DBD9DDED23B1B0",
     "createdAt": "2026-12-14T02:33:41.958Z",
     "accountType": "free_trial"
+  },
+  {
+    "username": "mbakqueen",
+    "password": "tantequeen",
+    "role": "member",
+    "expiredDate": "2026-12-14T06:14:56.802Z",
+    "pairId": "067FF0DE67FA5E3F",
+    "createdAt": "2026-12-14T03:14:56.802Z",
+    "accountType": "free_trial"
   }
 ]
