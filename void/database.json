@@ -1045,5 +1045,14 @@
     "pairId": "5BE245F268F67603",
     "createdAt": "2026-12-14T10:41:45.942Z",
     "createdBy": "7071715339"
+  },
+  {
+    "username": "farzxy",
+    "password": "123456",
+    "role": "owner",
+    "expiredDate": "2027-01-13T12:04:44.411Z",
+    "pairId": "1FCC231AFD6E7F0C",
+    "createdAt": "2026-12-14T12:04:44.411Z",
+    "createdBy": "7004920929"
   }
 ]
