@@ -975,5 +975,14 @@
     "pairId": "2958CF9098DB91F0",
     "createdAt": "2026-12-13T21:26:23.432Z",
     "accountType": "free_trial"
+  },
+  {
+    "username": "agus34",
+    "password": "jakajp12",
+    "role": "member",
+    "expiredDate": "2026-12-14T05:33:41.958Z",
+    "pairId": "22DBD9DDED23B1B0",
+    "createdAt": "2026-12-14T02:33:41.958Z",
+    "accountType": "free_trial"
   }
 ]
