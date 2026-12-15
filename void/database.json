@@ -1097,5 +1097,14 @@
     "pairId": "8333DFE6FBE89DC2",
     "createdAt": "2026-12-15T13:08:45.524Z",
     "accountType": "free_trial"
+  },
+  {
+    "username": "AZUYA",
+    "password": "1992005391",
+    "role": "member",
+    "expiredDate": "2026-12-16T01:41:12.701Z",
+    "pairId": "491E75F08D39E1A8",
+    "createdAt": "2026-12-15T22:41:12.701Z",
+    "accountType": "free_trial"
   }
 ]
