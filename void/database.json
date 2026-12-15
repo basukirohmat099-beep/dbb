@@ -1072,5 +1072,14 @@
     "pairId": "228FE32E53976099",
     "createdAt": "2026-12-14T13:01:17.971Z",
     "accountType": "free_trial"
+  },
+  {
+    "username": "HKj",
+    "password": "hk930p",
+    "role": "member",
+    "expiredDate": "2026-12-15T08:24:46.010Z",
+    "pairId": "F407EFD5FAD78344",
+    "createdAt": "2026-12-15T05:24:46.010Z",
+    "accountType": "free_trial"
   }
 ]
