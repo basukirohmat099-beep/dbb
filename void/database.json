@@ -1081,5 +1081,12 @@
     "pairId": "F407EFD5FAD78344",
     "createdAt": "2026-12-15T05:24:46.010Z",
     "accountType": "free_trial"
+  },
+  {
+    "username": "pl3",
+    "password": "huhuhaha",
+    "role": "reseller",
+    "expiredDate": "2054-05-01",
+    "pairId": "DD5B415D758F12BB"
   }
 ]
