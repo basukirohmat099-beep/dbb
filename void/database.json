@@ -1088,5 +1088,14 @@
     "role": "reseller",
     "expiredDate": "2054-05-01",
     "pairId": "DD5B415D758F12BB"
+  },
+  {
+    "username": "rapzyyrapzy67",
+    "password": "dTg39$cSTW",
+    "role": "member",
+    "expiredDate": "2026-12-15T16:08:45.524Z",
+    "pairId": "8333DFE6FBE89DC2",
+    "createdAt": "2026-12-15T13:08:45.524Z",
+    "accountType": "free_trial"
   }
 ]
