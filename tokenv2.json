@@ -608,6 +608,20 @@
       "status": "WAITING_PROOF",
       "createdAt": 1797339913000,
       "invites": []
+    },
+    "4466F59952F4": {
+      "id": "4466F59952F4",
+      "buyerId": 9020660098,
+      "buyerInfo": {
+        "first_name": "᭄𝐋𝐄𝐎𝐍࿐",
+        "last_name": "",
+        "username": "Leonn_store"
+      },
+      "role": "partner",
+      "price": 15000,
+      "status": "WAITING_PROOF",
+      "createdAt": 1797379775857,
+      "invites": []
     }
   },
   "addTokenUsage": {
