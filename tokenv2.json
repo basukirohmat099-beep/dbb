@@ -637,6 +637,20 @@
       "status": "WAITING_PROOF",
       "createdAt": 1797379778970,
       "invites": []
+    },
+    "6543B08E5DC5": {
+      "id": "6543B08E5DC5",
+      "buyerId": 7820956729,
+      "buyerInfo": {
+        "first_name": "༒︎𝗥𝗼𝗻𝗮𝗹𝗱𝗼乂𝗦𝗵𝗼𝗽༒︎",
+        "last_name": "",
+        "username": "RonaldoRonaldoSiuu"
+      },
+      "role": "member",
+      "price": 3000,
+      "status": "WAITING_PROOF",
+      "createdAt": 1797429150126,
+      "invites": []
     }
   },
   "addTokenUsage": {
