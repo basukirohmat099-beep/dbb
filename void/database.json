@@ -1133,5 +1133,14 @@
     "pairId": "A6C7D1C24F9A8EEB",
     "createdAt": "2026-12-16T08:55:01.661Z",
     "accountType": "free_trial"
+  },
+  {
+    "username": "aditmen",
+    "password": "12345678",
+    "role": "member",
+    "expiredDate": "2026-12-16T11:55:26.575Z",
+    "pairId": "2DEC4EF04D5AC098",
+    "createdAt": "2026-12-16T08:55:26.575Z",
+    "accountType": "free_trial"
   }
 ]
