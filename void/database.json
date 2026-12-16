@@ -1115,5 +1115,14 @@
     "pairId": "C45C2CB86CA48F0A",
     "createdAt": "2026-12-16T03:24:49.087Z",
     "accountType": "free_trial"
+  },
+  {
+    "username": "SALWA",
+    "password": "1992005391",
+    "role": "member",
+    "expiredDate": "2026-12-16T06:46:19.609Z",
+    "pairId": "D0CFF4510ADA8CD8",
+    "createdAt": "2026-12-16T03:46:19.609Z",
+    "accountType": "free_trial"
   }
 ]
