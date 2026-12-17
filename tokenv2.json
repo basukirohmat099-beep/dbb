@@ -652,11 +652,20 @@
       },
       "role": "member",
       "price": 3000,
-      "status": "WAITING_ACC",
+      "status": "WAITING_GROUPS",
       "createdAt": 1797501523063,
-      "invites": [],
+      "invites": [
+        {
+          "chatId": "-1004264056989",
+          "inviteLink": "https://t.me/+pYJpsPYXDwg0NDRl",
+          "approved": false
+        }
+      ],
       "proofFileId": "AgACAgUAAxkBAAIFr2sjtDY10CvOQcxcFASjkCLFUwo1AAIrFWsbB4ohVVilXvKF2lFfAQADAgADeQADPQQ",
-      "proofAt": 1797502007190
+      "proofAt": 1797502007190,
+      "inviteCreatedAt": 1797502073423,
+      "approvedAt": 1797502073423,
+      "approvedBy": 7565486613
     },
     "4642A5748FB6": {
       "id": "4642A5748FB6",
