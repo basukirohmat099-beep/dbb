@@ -1151,5 +1151,14 @@
     "pairId": "5C710B53F06BFDEE",
     "createdAt": "2026-12-16T11:52:51.910Z",
     "accountType": "free_trial"
+  },
+  {
+    "username": "Raps",
+    "password": "rapa12",
+    "role": "member",
+    "expiredDate": "2036-12-14T10:14:26.524Z",
+    "pairId": "4BB0968D466B1849",
+    "createdAt": "2026-12-17T10:14:26.524Z",
+    "createdBy": "8716969549"
   }
 ]
