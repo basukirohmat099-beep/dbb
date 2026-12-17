@@ -677,9 +677,11 @@
       },
       "role": "owner",
       "price": 25000,
-      "status": "WAITING_PROOF",
+      "status": "WAITING_ACC",
       "createdAt": 1797501672518,
-      "invites": []
+      "invites": [],
+      "proofFileId": "AgACAgUAAxkBAAIF2Gsj0VPC7Xin9UKpwWnSjpKUOuKLAALKEmsbyIshVZKhyke9O-AcAQADAgADdwADPQQ",
+      "proofAt": 1797509460278
     },
     "F95D3199E260": {
       "id": "F95D3199E260",
