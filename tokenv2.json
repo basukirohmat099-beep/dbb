@@ -592,9 +592,11 @@
       },
       "role": "staff",
       "price": 45000,
-      "status": "WAITING_PROOF",
+      "status": "WAITING_ACC",
       "createdAt": 1797256128270,
-      "invites": []
+      "invites": [],
+      "proofFileId": "AgACAgUAAxkBAAIFsWsjtDsUxfDSGDIvZUCxKCwF9BDPAAJsEmsbyIshVZ2LdV-oe-m2AQADAgADeQADPQQ",
+      "proofAt": 1797502012514
     },
     "4466F59952F4": {
       "id": "4466F59952F4",
