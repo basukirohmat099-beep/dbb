@@ -680,6 +680,20 @@
       "status": "WAITING_PROOF",
       "createdAt": 1797501672518,
       "invites": []
+    },
+    "F95D3199E260": {
+      "id": "F95D3199E260",
+      "buyerId": 8239692820,
+      "buyerInfo": {
+        "first_name": "Danzy | Traveler",
+        "last_name": "",
+        "username": "XCP_VRzTeam"
+      },
+      "role": "owner",
+      "price": 25000,
+      "status": "WAITING_PROOF",
+      "createdAt": 1797509386919,
+      "invites": []
     }
   },
   "addTokenUsage": {
