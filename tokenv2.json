@@ -681,20 +681,6 @@
       "createdAt": 1797501672518,
       "invites": []
     },
-    "3E499495FEE0": {
-      "id": "3E499495FEE0",
-      "buyerId": 8239692820,
-      "buyerInfo": {
-        "first_name": "Danzy | Traveler",
-        "last_name": "",
-        "username": "XCP_VRzTeam"
-      },
-      "role": "admin",
-      "price": 20000,
-      "status": "WAITING_PROOF",
-      "createdAt": 1797509202961,
-      "invites": []
-    },
     "8875995A8D6A": {
       "id": "8875995A8D6A",
       "buyerId": 8239692820,
