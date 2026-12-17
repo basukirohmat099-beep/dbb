@@ -179,20 +179,6 @@
       "createdAt": 1796811599565,
       "invites": []
     },
-    "7A03C020F674": {
-      "id": "7A03C020F674",
-      "buyerId": 8637009913,
-      "buyerInfo": {
-        "first_name": "Ranvi4",
-        "last_name": "",
-        "username": "Ranvi4"
-      },
-      "role": "reseller",
-      "price": 8000,
-      "status": "WAITING_PROOF",
-      "createdAt": 1796813257386,
-      "invites": []
-    },
     "0D6A1F2AC729": {
       "id": "0D6A1F2AC729",
       "buyerId": 9156892654,
