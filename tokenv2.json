@@ -648,9 +648,11 @@
       },
       "role": "member",
       "price": 3000,
-      "status": "WAITING_PROOF",
+      "status": "WAITING_ACC",
       "createdAt": 1797501523063,
-      "invites": []
+      "invites": [],
+      "proofFileId": "AgACAgUAAxkBAAIFr2sjtDY10CvOQcxcFASjkCLFUwo1AAIrFWsbB4ohVVilXvKF2lFfAQADAgADeQADPQQ",
+      "proofAt": 1797502007190
     },
     "4642A5748FB6": {
       "id": "4642A5748FB6",
