@@ -1161,5 +1161,14 @@
     "createdAt": "2026-12-17T10:14:26.524Z",
     "createdBy": "8716969549",
     "lastSend": 1797504722526
+  },
+  {
+    "username": "danzzy",
+    "password": "dip129kurtor",
+    "role": "member",
+    "expiredDate": "2036-12-14T12:37:57.600Z",
+    "pairId": "F1D7892B341986DE",
+    "createdAt": "2026-12-17T12:37:57.600Z",
+    "createdBy": "8239692820"
   }
 ]
