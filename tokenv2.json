@@ -677,11 +677,25 @@
       },
       "role": "owner",
       "price": 25000,
-      "status": "WAITING_ACC",
+      "status": "WAITING_GROUPS",
       "createdAt": 1797501672518,
-      "invites": [],
+      "invites": [
+        {
+          "chatId": "-1004264056989",
+          "inviteLink": "https://t.me/+UJJGcZF8Veg3ZmRl",
+          "approved": false
+        },
+        {
+          "chatId": "-1003776189253",
+          "inviteLink": "https://t.me/+H2pjB0gWMpQ1OGFl",
+          "approved": false
+        }
+      ],
       "proofFileId": "AgACAgUAAxkBAAIF2Gsj0VPC7Xin9UKpwWnSjpKUOuKLAALKEmsbyIshVZKhyke9O-AcAQADAgADdwADPQQ",
-      "proofAt": 1797509460278
+      "proofAt": 1797509460278,
+      "inviteCreatedAt": 1797513876029,
+      "approvedAt": 1797513876029,
+      "approvedBy": 7565486613
     },
     "F95D3199E260": {
       "id": "F95D3199E260",
