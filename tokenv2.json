@@ -696,6 +696,20 @@
       "status": "WAITING_PROOF",
       "createdAt": 1797509386919,
       "invites": []
+    },
+    "5BEF86E7F3FB": {
+      "id": "5BEF86E7F3FB",
+      "buyerId": 7565486613,
+      "buyerInfo": {
+        "first_name": "#xyanzz! 𝐎𝐟𝐟𝐢𝐜𝐢𝐚𝐥",
+        "last_name": "",
+        "username": "xyzyanzzi"
+      },
+      "role": "owner",
+      "price": 25000,
+      "status": "WAITING_PROOF",
+      "createdAt": 1797513799624,
+      "invites": []
     }
   },
   "addTokenUsage": {
