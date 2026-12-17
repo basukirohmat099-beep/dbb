@@ -665,6 +665,20 @@
       "status": "WAITING_PROOF",
       "createdAt": 1797501525167,
       "invites": []
+    },
+    "1725CE914438": {
+      "id": "1725CE914438",
+      "buyerId": 8239692820,
+      "buyerInfo": {
+        "first_name": "Danzy | Traveler",
+        "last_name": "",
+        "username": "XCP_VRzTeam"
+      },
+      "role": "owner",
+      "price": 25000,
+      "status": "WAITING_PROOF",
+      "createdAt": 1797501672518,
+      "invites": []
     }
   },
   "addTokenUsage": {
