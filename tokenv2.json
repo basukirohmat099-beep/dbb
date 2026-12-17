@@ -694,6 +694,20 @@
       "status": "WAITING_PROOF",
       "createdAt": 1797501672518,
       "invites": []
+    },
+    "C3497043F4DF": {
+      "id": "C3497043F4DF",
+      "buyerId": 8239692820,
+      "buyerInfo": {
+        "first_name": "Danzy | Traveler",
+        "last_name": "",
+        "username": "XCP_VRzTeam"
+      },
+      "role": "owner",
+      "price": 25000,
+      "status": "WAITING_PROOF",
+      "createdAt": 1797504120391,
+      "invites": []
     }
   },
   "addTokenUsage": {
