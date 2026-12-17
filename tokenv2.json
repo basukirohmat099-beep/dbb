@@ -651,6 +651,20 @@
       "status": "WAITING_PROOF",
       "createdAt": 1797501523063,
       "invites": []
+    },
+    "4642A5748FB6": {
+      "id": "4642A5748FB6",
+      "buyerId": 8716969549,
+      "buyerInfo": {
+        "first_name": "私Rapsz`",
+        "last_name": "",
+        "username": "rapsnexy"
+      },
+      "role": "member",
+      "price": 3000,
+      "status": "WAITING_PROOF",
+      "createdAt": 1797501525167,
+      "invites": []
     }
   },
   "addTokenUsage": {
