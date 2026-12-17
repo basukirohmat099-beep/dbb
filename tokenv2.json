@@ -694,20 +694,6 @@
       "status": "WAITING_PROOF",
       "createdAt": 1797501672518,
       "invites": []
-    },
-    "7290AB26E728": {
-      "id": "7290AB26E728",
-      "buyerId": 8239692820,
-      "buyerInfo": {
-        "first_name": "Danzy | Traveler",
-        "last_name": "",
-        "username": "XCP_VRzTeam"
-      },
-      "role": "moderator",
-      "price": 30000,
-      "status": "WAITING_PROOF",
-      "createdAt": 1797504099188,
-      "invites": []
     }
   },
   "addTokenUsage": {
