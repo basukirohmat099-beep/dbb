@@ -1188,5 +1188,14 @@
     "pairId": "E29C5109E317BBC9",
     "createdAt": "2026-12-17T13:15:14.203Z",
     "accountType": "free_trial"
+  },
+  {
+    "username": "danzzzyy",
+    "password": "danzdut9",
+    "role": "owner",
+    "expiredDate": "2036-12-14T13:55:49.751Z",
+    "pairId": "8E33E514DD718DFD",
+    "createdAt": "2026-12-17T13:55:49.751Z",
+    "createdBy": "8239692820"
   }
 ]
