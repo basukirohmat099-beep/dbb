@@ -1198,5 +1198,14 @@
     "createdAt": "2026-12-17T13:55:49.751Z",
     "createdBy": "8239692820",
     "lastSend": 1797547942486
+  },
+  {
+    "username": "rafz",
+    "password": "free1234",
+    "role": "member",
+    "expiredDate": "2026-12-18T03:21:21.155Z",
+    "pairId": "3181C038AFB32B0A",
+    "createdAt": "2026-12-18T00:21:21.155Z",
+    "accountType": "free_trial"
   }
 ]
